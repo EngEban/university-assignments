@@ -1,0 +1,65 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0f0f1a; color: #e0e0e0; font-family: 'Inter', sans-serif; padding-bottom: 5px; }
+
+.header {
+    background: linear-gradient(135deg, #1a1a2e, #2d1b3d);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #ce93d8;
+    margin-bottom: 30px;
+}
+.header h1 { color: #fff; font-size: 1.8rem; }
+.header h1 span { color: #ce93d8; }
+
+.container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+/* أزرار وعناصر التحكم */
+.btn {
+    background: #ce93d8; color: #1a1a2e; border: none;
+    padding: 10px 20px; border-radius: 6px; font-weight: 600;
+    cursor: pointer; text-decoration: none; display: inline-block;
+    font-family: 'Inter', sans-serif; font-size: 0.95rem;
+}
+.btn:hover { background: #e1bee7; }
+.btn-danger { background: #f44336; color: #fff; }
+.btn-danger:hover { background: #e53935; }
+.btn-secondary { background: rgba(255,255,255,0.1); color: #fff; }
+.btn-secondary:hover { background: rgba(255,255,255,0.2); }
+
+.top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+
+/* الجداول */
+table { width: 100%; border-collapse: collapse; margin-top: 15px; background: rgba(255,255,255,0.02); border-radius: 8px; overflow: hidden; }
+th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.08); }
+th { background: rgba(255,255,255,0.05); color: #ce93d8; }
+tr:hover { background: rgba(255,255,255,0.04); }
+.actions a { text-decoration: none; margin-right: 12px; font-size: 0.9rem; }
+.actions .edit { color: #ce93d8; }
+.actions .delete { color: #f44336; }
+
+/* النماذج والمدخلات */
+form { background: rgba(255,255,255,0.02); padding: 25px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); }
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; color: #aaa; font-size: 0.9rem; }
+input[type="text"], input[type="email"] {
+    width: 100%; padding: 10px; background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1); color: #e0e0e0;
+    border-radius: 6px; outline: none; font-family: 'Inter', sans-serif;
+}
+input:focus { border-color: #ce93d8; }
+
+/* التنبيهات */
+.alert { padding: 12px; border-radius: 6px; margin-bottom: 20px; font-size: 0.95rem; }
+.alert-success { background: #4caf50; color: #fff; }
+.alert-error { background: #f44336; color: #fff; }
+
+/* التنقل بين الصفحات */
+.pagination { display: flex; justify-content: center; gap: 8px; margin-top: 25px; }
+.pagination a {
+    color: #fff; background: rgba(255,255,255,0.05); padding: 8px 14px;
+    border-radius: 4px; text-decoration: none; font-size: 0.9rem;
+}
+.pagination a.active { background: #ce93d8; color: #1a1a2e; font-weight: bold; }

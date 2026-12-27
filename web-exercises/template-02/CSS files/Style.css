@@ -1,0 +1,1211 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* general css */
+
+.list-unstyled{
+    list-style: none;
+}
+.container{
+    width:80%;
+    margin: auto;
+}
+
+.pd-y{
+    padding: 100px 0;
+}
+
+.pd-y-50{
+    padding: 50px 0;
+}
+.mg-30{
+    margin-bottom: 100px;
+}
+
+:root{
+    --maincolor: #7b5244 ;
+    --subcolor: #333 ;
+    
+}
+a{
+    text-decoration: none;
+}
+
+.section-header{
+    text-align: center;
+    margin: 0 auto ;
+
+
+}
+.section-title{
+    font-size: 32px;
+    text-transform: capitalize;
+    margin-bottom:10px ;
+}
+
+.line{
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: var(--maincolor);
+    margin:  auto ;
+    transition: width 1s;
+}
+
+.section-header:hover .line {
+    width: 150px;
+}
+
+
+
+
+
+/* general bollets */
+
+.bollets{
+    position: absolute;
+    list-style: none;
+    text-align: center;
+    left: 47%;
+    top:430px; 
+}
+.bollets li{
+    display:inline-block;
+    width:15px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 10px 2px;
+    transition: transform 0.2s;
+}
+
+.bollets li.active{
+    background-color: var(--maincolor);
+    transform: scale(1.1);
+}
+.bollets li.not-active{
+    background-color: var(--subcolor);
+    transform: scale(0.8);
+}
+.bollets li.active:hover{
+    background: var(--subcolor);
+    transform: scale(0.8);
+}
+.bollets li.not-active:hover{
+    background: var(--maincolor);
+    transform: scale(1.1);
+}
+
+
+/* Header */
+header{
+    padding:30px 0;
+    z-index: 1000;
+    
+    
+}
+
+.header-content{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.header-content ul li {
+   display: inline-block;
+
+}
+
+.header-content img{
+    flex: 1;
+    max-width: 175px;
+    height: 80px;
+    text-align: start;
+}
+
+.header-content nav{
+flex: 4;
+
+}
+
+.header-content .login{
+flex: 1;
+}
+
+
+nav ul , .login ul{
+    display: flex;
+}
+
+nav ul {
+    justify-content: center;
+}
+
+.login ul{
+    justify-content: end;
+}
+
+
+
+nav ul li a , .login ul li  a{
+  color:var(--subcolor);
+  text-transform: capitalize;
+
+}
+
+
+/* تاثير البوردر على اللينكات   */
+nav ul li  .link-item { 
+    padding: 10px 24px;
+    font-weight: bold;
+    position: relative;
+}
+
+
+nav ul li .link-item:before{
+    content: "";
+    position: absolute;
+    border-width: 0 2px;
+    border-color: var(--maincolor);
+    border-style: solid;
+    width: 98.5%; /* اعطينها طول وعرض العنصر الاب */
+    height: 100%;
+    top: 0; /*وهذه عشان نحكمه من فوق ما يتحرك لتحت بالمرة */
+   left: 0; /*اعطيناه ليفت صفر عشان البوردر ما يلزق بيمين العرض يعني ما يترحك لليمين بالمرة*/
+   transform: scale3d(1,0,1); /*عملنا التاثسر بالسكيلد اول اشي اعطيناه سكيلد مخفي بعدين اظهرناه تحت اعلمناها بالتري دي الواي اخدت قيمة صفر عشان تكون مخفية اما الزيد والاكس اخد واحد عشان يثبته في مكانهي */
+   transition: transform 0.3s;
+}
+
+nav ul li .link-item:hover:before{
+   transform: scale3d(1,1,1);
+}
+
+
+nav ul li .link-item:after{
+    content: "";
+    position: absolute;
+    border-width: 2px 0px;
+    border-color: var(--maincolor);
+    border-style: solid;
+    width: 100%; /* اعطينها طول وعرض العنصر الاب */
+    height: 92%;
+    bottom: 0; /*وهذه عشان نحكمه من فوق ما يتحرك لفوق بالمرة */
+   right:0; 
+   transform: scale3d(0,1,1); 
+   transition: transform 0.3s;
+}
+
+nav ul li .link-item:hover:after{
+   transform: scale3d(1,1,1);
+   transition-delay: 0.2s;
+   transform-origin: left;
+}
+
+
+
+
+
+
+
+.login ul li  a{
+    padding: 6px  ;
+    
+    font-weight: bold;
+}
+
+.login ul .icon{
+    font-size: 23px;
+}
+
+.login ul .last-icon{
+    position: relative;
+    margin: 0 3px;
+}
+.login ul .last-icon:after{
+    position: absolute;
+    top: -10px;
+    right: -5px;
+    content: "0";
+    background:var(--maincolor);
+     color: #fff ;
+     font-size: 9px;
+     width: 12px;
+     height: 12px;
+     line-height: 12px;
+     border-radius: 50%;
+     
+
+}
+
+/* Drop Down */
+.drop-down{
+    position: relative;
+    z-index: 1000;
+}
+
+.drop-menu{ 
+    position: absolute;
+    width: 400px;
+    height: 185px;
+    background-color: #fff;
+    border: 3px solid var(--maincolor);
+    padding: 5px;
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s , visibility 2s ;
+    transform: scale(0);
+    visibility: hidden;
+    opacity: 0;
+    
+}
+
+.drop-down:hover .drop-menu{
+    transform: scale(1);
+    visibility: visible;
+    opacity: 1;
+}
+
+.drop-menu ul {
+    display: table-cell;
+    padding: 5px 10px;
+    text-align:left;
+    
+}
+
+
+
+.drop-menu ul li:first-child a{
+    display: block;
+    width: 100%;
+    text-align: start;
+    text-transform:capitalize;
+    font-weight:bold;
+    border-bottom: 1.5px dotted var(--maincolor);
+    margin-bottom: 10px
+} 
+.drop-menu ul li{
+    padding:5px 0;
+}
+
+
+.drop-menu ul li a:hover{
+    color: var(--maincolor);
+}
+
+/* .drop-menu-more */
+
+.drop-menu-more{
+    position: absolute;
+    width: 120px;
+    height: 100px;
+    background-color: #fff;
+    border: 3px solid var(--maincolor);
+    padding: 5px;
+    margin-top: 30px;
+    display: flex; 
+    justify-content: left;
+    transition: transform 0.5s , visibility 2s ;
+    transform: scale(0);
+    visibility: hidden;
+    opacity: 0;
+    left: 20px;
+}
+
+.drop-down:hover .drop-menu-more{
+    transform: scale(1);
+    visibility: visible;
+    opacity: 1;
+} 
+
+.drop-menu-more ul {
+
+    display: table-cell;
+    /* padding: 5px 10px; */
+    text-align:left;
+    
+}
+
+.drop-menu-more ul li{
+    text-align: left;
+   padding:0  1px;
+    line-height: 2;
+
+}
+
+
+/* slider */
+.slider img{
+    width: 95%;
+}
+
+.banner-item{
+    position: relative;
+    
+   
+}
+
+
+
+
+
+.banner-bollets{
+    position: absolute;
+    list-style: none;
+    text-align: center;
+    bottom:200;
+    left: 47%;
+   top:470px;
+   visibility: hidden;
+  
+   
+}
+
+.banner-bollets li{
+    display:inline-block;
+    width:15px;
+    height: 12px;
+    background-color: #8e8e8e;
+    border-radius: 50%;
+    margin: 12px 6px;
+    
+}
+
+
+
+.banner-bollets .active{
+    background-color: #111;
+
+
+}
+
+.banner-item:hover .banner-bollets {
+    visibility: visible;
+    
+
+}
+
+.banner-bollets .not-active{
+    background-color: #ffffff;
+
+
+}
+
+
+
+.banner-bollets .active:hover{
+    background-color: rgb(212, 205, 205);
+    opacity: 0.6;
+}
+
+
+.banner-bollets .not-active:hover{
+    background-color: rgba(255, 255, 255, 0.745);
+    opacity: 0.6;
+}
+
+
+
+
+/* Catogory Section */
+
+.catogory-items{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    column-gap: 20px ;
+    position: relative;
+   
+}
+
+
+.catogory-item img{
+    width: 100%;
+    margin-bottom: 15px;
+    
+}
+.catogory-item{
+    position: relative;
+}
+
+
+.catogory-item .catogory-item-subtitle{
+    font-size: 13px;
+    color: #939090;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+
+.catogory-item .catogory-item-title{
+    color: #111;
+     margin-bottom: 10px; 
+     font-size: 17px; 
+    text-transform: capitalize;
+}
+
+.catogory-item .icon{
+    display: block;
+    background-color: var(--maincolor);
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    position: absolute;
+    bottom: 0%;
+    right: 0;
+    /* visibility: hidden; */
+    transform: scale(0);
+    opacity: 0;
+    transition: transform 0.6s ,opacity 0.6s;
+    transition: color 0.5s;
+    border-radius: 5%;
+}
+.catogory-item:hover .icon{
+    /* visibility: visible; */
+    transform: scale(1);
+    opacity: 1;
+}
+.catogory-item .icon:hover{
+    color: #111;
+}
+
+
+
+
+/* discount section */
+.discount{
+    display: grid;
+    grid-template-columns: 49% 24% 24%;
+   gap: 0 2%;
+   margin: 60px 0;
+   
+}
+
+.discount-desc{
+    background: #f7f3ef;
+    padding: 0 15px;
+    height: 400px;
+    position: relative;
+}
+.discount-desc .top{
+    position: relative;
+    padding-left: 80px;
+    margin: 20px 0;
+}
+
+.discount-desc .top .icon{
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 60px;
+    color: var(--maincolor);
+}
+
+
+.discount-desc p{
+    line-height: 1.8;
+}
+.discount-desc .lines{
+    /* text-align: right; */
+    position: absolute;
+    bottom: 40px;
+    right: 5px;
+}
+.discount-desc .lines span {
+    display: inline-block;
+    width: 60px;
+    height: 3px;
+    margin: 0 2.5px;
+    background-color: var(--maincolor);
+    transition: background 0.3s;
+
+}
+
+.discount-desc .lines span:hover{
+    background-color: #9f9797;
+}
+
+
+
+
+
+.discount-item {
+
+    position: relative;
+}
+
+.discount-item img{
+    width: 100%;
+     height: 380px;
+     transition: transform 0.8s;
+}
+
+.discount-item img:hover{
+    transform: scale(1.04);
+    
+}
+
+
+.discount-item .discount-item-info{
+    position: absolute;
+    top: 20px;
+    left: 10px;
+}
+
+.discount-item .discount-item-info h3{
+    text-transform: capitalize;
+    font-size: 18px;
+    color: var(--maincolor);
+    margin-bottom: 5px;
+}
+
+.discount-item .discount-item-info h2{
+    text-transform: capitalize;
+   
+    color: var(--subcolor);
+}
+
+
+/* sprites section */
+
+.sprites{
+    display: flex;
+    margin-bottom:60px ;
+}
+
+
+.srpites-item{
+    flex:1;
+    text-align: center;
+    border-right: 1px solid var(--maincolor);
+}
+.srpites-item:last-child{
+    border: 0;
+}
+
+.srpites-item-info h4{
+    font-size: 17px;
+    text-transform: capitalize;
+    color: #111;
+    margin-top: 10px ;
+}
+
+
+.srpites-item-info span{
+    color: gray;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+
+
+.sprites-icon{
+    background: url(../images/service-icon.png) no-repeat;
+    height: 60px;
+}
+
+.sprites-icon-1{
+    background-position: center 0;
+    transition: background 0.5s ;
+}
+
+
+.sprites-icon-1:hover{
+    background-position: center -90px;
+}
+
+
+.sprites-icon-2{
+    background-position: center -180px;
+    transition: background 0.5s ;
+}
+
+
+.sprites-icon-2:hover{
+    background-position: center -270px;
+}
+
+
+
+.sprites-icon-3{
+    background-position: center -360px;
+    transition: background 0.5s ;
+}
+
+
+.sprites-icon-3:hover{
+    background-position: center -450px;
+}
+
+
+
+
+.sprites-icon-4{
+    background-position: center -540px;
+    transition: background 0.5s ;
+}
+
+
+.sprites-icon-4:hover{
+    background-position: center -640px;
+}
+
+
+
+.sprites-icon-5{
+    background-position: center -720px;
+    transition: background 0.5s ;
+}
+
+
+.sprites-icon-5:hover{
+    background-position: center -810px;
+}
+hr{
+    color: var(--maincolor);
+    margin-bottom:80px ;
+}
+/* products section */
+
+
+
+.list-products {
+ display: flex;
+ justify-content: center;
+}
+.list-products li{
+    margin: 40px 20px 20px 20px;
+}
+
+.list-products li a{
+    color: var(--subcolor);   
+}
+
+.products-items{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px 20px;
+    margin: 50px 0;
+}
+.products-item{
+    position: relative;
+    flex: 1;
+    
+}  
+
+.products-img{
+    position: relative;
+}
+
+
+.products-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: scaleX(0);
+    transition: transform 0.3s;
+ 
+    
+}
+
+ .products-overlay ul {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.products-overlay ul a li {
+    display: inline-block;
+    text-align: center;
+    width: 40px;
+    height: 40px;
+    background:var(--maincolor);
+    
+}
+
+.products-overlay ul li i{
+    line-height: 40px;
+    color: #fff;
+    font-size:13px;
+} 
+
+
+
+.products-item:hover .products-overlay{
+    transform: scaleX(1);
+}  
+
+
+.products-info i{
+    margin: 5px 0 ;
+    font-size: 16px;
+}
+
+.products-info i.active{
+    color: rgb(255, 221, 0);
+    
+}
+
+.products-info i:last-of-type{
+    color: #312525;
+
+}
+
+
+
+
+.products-info p:first-of-type{
+    color: var(--subcolor);
+    font-size: 17px;
+    text-transform: capitalize;
+    margin-bottom: 3px;
+
+}
+
+.products-info p:last-of-type{
+    font-size: 15px;
+    text-transform: capitalize;
+    margin-bottom: 3px;
+    font-weight: bold;
+}
+
+/* comments section */
+
+.comments-desc{
+    display: grid;
+    grid-template-columns: 35% 62%;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.comments-img img{
+    width: 100%;
+    height: 350px;
+}
+
+.comments-content{
+   background: #f7f3ef;
+    padding: 0 15px;
+    height: 350px;
+    position: relative;
+}
+
+
+.comments-content .top{
+    position: relative;
+    padding-left: 80px;
+    margin: 20px 0 100px 0;
+}
+
+.comments-content .top h3{
+    font-size: 40px;
+    position: absolute;
+    left: 20px;
+    top: -10px;
+    color: var(--maincolor);
+}
+
+.comments-content .top span{
+    font-size: 16px;
+    position: absolute;
+    text-transform: capitalize;
+    left: 20px;
+    top: 36px;
+    color: var(--maincolor);
+}
+
+
+.comments-content .top h2{
+    position: absolute;
+    left: 120px;
+    top: 0px;
+    font-size: 30px;
+    text-transform: capitalize;
+    color:#222
+}
+
+
+
+
+.comments-content p {
+     line-height: 1.8;
+     color: grey;
+}
+
+
+
+.comments-content .lines{
+    position: absolute;
+    bottom: 40px;
+    right: 5px;
+}
+.comments-content .lines span {
+    display: inline-block;
+    width: 60px;
+    height: 3px;
+    margin: 0 2.5px;
+    background-color: var(--maincolor);
+    transition: background 0.3s;
+
+}
+
+.comments-content .lines span:hover{
+    background-color: #9f9797;
+}
+
+
+
+footer{
+    background: #000;
+    /* text-align: center; */
+     padding: 20px 0;
+     height: 450px;
+}
+
+.fotter-items{
+    display: grid;
+    grid-template-columns: 35% 15% 15% 35%;
+     margin: 20px 0;
+     gap: 50px;
+}
+
+.fotter-item-1  img{
+    text-align: left;
+    width: 150px;
+    margin-bottom: 15px;
+
+}
+
+.fotter-item-1 p{
+    color: #777;
+    text-transform: capitalize;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.fotter-item-1 button{
+    background: #111;
+    padding: 5px;
+    transition: background 0,5s;
+    text-transform: capitalize;
+    width: 220px;
+    height: 55px;
+    border: 1px solid #444;
+    border-radius: 2%;
+}
+
+.btn-icon{
+font-size: 20px;
+color:greenyellow ;
+}
+
+.fotter-item-1 button a{
+    color: #999;
+    font-size: 20px;
+     transition: color 0.6s;
+}
+
+
+
+   
+
+
+.fotter-item-1 p:last-of-type{
+    margin-top: 70px;
+}
+
+
+.footer-item h3{
+    color:#ffF;
+    font-size: 23px;
+    text-transform: capitalize;
+
+} 
+
+
+.footer-item .list-desc li  {
+    margin: 13px 0;
+
+}
+
+
+.footer-item .list-desc li a {
+    color:#777;
+    text-transform: capitalize;
+
+}
+
+
+form input{
+    width: 200px;
+    padding: 5px;
+    outline: none;
+    border-bottom: #333 0.3px solid ;
+    margin-top: 80px;
+    background: #000;
+}
+form input:placeholder-shown{
+    color: #999;
+}
+form input:focus{
+    padding: 7px;
+    width: 250px;
+}
+
+
+
+
+
+.list-icon{
+    text-align: left;
+    color: #777;
+    font-size: 23px;
+    display: flex
+}
+
+
+.list-icon i{
+   margin: 40px 20px 0  0;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

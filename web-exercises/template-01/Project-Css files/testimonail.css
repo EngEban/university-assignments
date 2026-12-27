@@ -1,0 +1,50 @@
+
+/* Testimonail section */
+.testimonail {
+    position: relative;
+    background-image: url(../images/background/background3.jpg);
+    height: 400px;
+    background-attachment: fixed;
+    background-size: cover;
+
+}
+
+
+.testimonail-item{
+    float: left;
+    width: 50%;
+    padding: 120px 0;
+    color: #fff;
+    
+}
+
+.testimonail-item .testimonail-item-toplayer{
+    padding: 10px 0 40px 100px ;
+    position: relative;
+}
+
+.testimonail-item .testimonail-item-toplayer img{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    border-radius: 50%;
+}
+
+.testimonail-item .testimonail-item-toplayer h2{
+    text-transform: capitalize;
+    color: #6195ff;
+    margin: 5px 0px;
+}
+
+.testimonail-item .testimonail-item-toplayer span{
+    font-size: 16px;
+
+}
+
+
+
+
+.testimonail-item-desc{
+    font-size: 17px;
+    line-height: 1.4;
+}

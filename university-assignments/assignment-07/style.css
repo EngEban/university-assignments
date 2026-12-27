@@ -1,0 +1,266 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    padding-top: 56px; 
+}
+
+
+.carousel-item {
+    height: 60vh;
+    min-height: 400px;
+    background: no-repeat center center;
+    background-size: cover;
+}
+
+.carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.carousel-caption {
+    bottom: 35%;
+    z-index: 2;
+}
+
+
+.card {
+    border: 1px solid #eef0f2;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* أزرار الطلب والحجز والألوان المميزة */
+.btn-order, .btn-reserve {
+    background-color: #198754;
+    color: white;
+    border: 1px solid #198754;
+    border-radius: 4px;
+    padding: 6px 16px;
+}
+
+.btn-order:hover, .btn-reserve:hover {
+    background-color: #146c43;
+    color: white;
+}
+
+.price-text {
+    color: #198754;
+    font-weight: bold;
+    font-size: 1.15rem;
+}
+
+/* Our Story section */
+.story-section {
+    background-color: #f9f9f9;
+    padding: 5.5rem 0;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 4rem;
+}
+
+.story-figure {
+    margin: 0;
+}
+
+.story-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 20px 45px rgba(33, 33, 33, 0.1);
+}
+
+.story-content {
+    max-width: 32rem;
+}
+
+.story-title {
+    margin: 0 0 1.5rem;
+    font-size: clamp(2.4rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    color: #222222;
+}
+
+.story-copy {
+    margin: 0 0 1.5rem;
+    font-size: 1.02rem;
+    line-height: 1.8;
+    color: #6d6d6d;
+}
+
+.story-features {
+    list-style: none;
+    padding: 0;
+    margin: 2.2rem 0 0;
+}
+
+.story-features li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.1rem;
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: #2f2f2f;
+}
+
+.story-features li:last-child {
+    margin-bottom: 0;
+}
+
+.feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    background: #2a8a58;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    box-shadow: 0 8px 18px rgba(42, 138, 88, 0.25);
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .story-section {
+        padding: 4rem 0;
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .story-content {
+        max-width: 100%;
+    }
+
+    .story-title {
+        font-size: 2.2rem;
+    }
+
+    .story-copy {
+        font-size: 1rem;
+    }
+}
+
+footer {
+    background-color: #1b1f23;
+}
+
+.footer {
+    background-color: #1b1f23;
+    padding: 4rem 0 2rem;
+    color: #ffffff;
+}
+
+.footer-grid {
+    align-items: start;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-heading {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #2fbf71;
+}
+
+.footer-text {
+    margin-bottom: 0.6rem;
+    color: #bfbfbf;
+    line-height: 1.7;
+}
+
+.footer-social-column {
+    align-items: center;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.1rem;
+}
+
+.footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.8rem;
+    height: 2.8rem;
+    border: 1.5px solid #2fbf71;
+    border-radius: 50%;
+    background: transparent;
+    color: #ffffff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.footer-social-link:hover,
+.footer-social-link:focus-visible {
+    background-color: transparent;
+    transform: translateY(-2px);
+}
+
+.footer-divider {
+    margin: 2.4rem auto 1.2rem;
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.25), transparent);
+}
+
+.footer-copyright {
+    text-align: center;
+    color: #9aa0a6;
+    font-size: 0.92rem;
+}
+
+@media (min-width: 768px) {
+    .footer-social-column {
+        align-items: flex-start;
+    }
+
+    .footer-socials {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 767px) {
+    .footer {
+        padding: 3rem 0 1.75rem;
+    }
+
+    .footer-heading {
+        margin-bottom: 0.6rem;
+    }
+}

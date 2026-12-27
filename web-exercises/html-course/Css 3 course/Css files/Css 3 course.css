@@ -1,0 +1,1677 @@
+
+/* CSS 3 COURSE */
+body{
+     padding: 15px;
+   margin: 0;  
+}
+
+section{
+    perspective: 800px;
+    /* perspective-origin:bottom left ; */
+}
+/* 
+ CSS 3 اختصارات لازم نكابها عشان المتصفحات تتعرف على محتوى 
+-webkit- >>> crhome
+-moz-    >>> firfox
+-o-      >>> opera
+-ms-     >>> IE
+
+*/
+
+/* 1- border-raduis: ; 
+ بتاخد اربع قيم 
+
+  border-top-left-radius: ; من اليسار العلوي
+  border-top-right-radius: ; من اليمين العلوي 
+  border-bottom-right-radius: ; من الينيت السفلي 
+  border-bottom-left-radius: ; من اليسار السفلي
+  نلاحظ انها تدور حول عكس عقارب الساعة لو اخدت القيم الاتربع كلها في نفس السطر 
+  border-raduis:30px 10px 15px 40px  ;
+   border-radius: 50%; يحولها دائرة
+*/
+/*
+.one{
+  width: 200px;
+  height: 200px;
+  text-align: center;
+  margin: 100px auto;
+  background:yellow;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius:15px ;
+  border-bottom-left-radius:40px ;
+  border-radius:100px 50px 100px 50px  ;
+  border-radius: 50%; 
+}
+*/
+
+
+/* 
+
+2 - background-size: cover, contain ;
+
+First: background-size: contain ; بتاخد مساحة الصورة فقط حسب خجم الصورة 
+
+Second: background-size: cover;  بتاخد كل مساحة الشاشة 
+
+*/
+/*
+
+.one{
+    background: url(../images/background3.jpg) no-repeat;
+    height: 800px;
+    background-size: contain ;
+    background-size: cover;
+    background-origin: ;
+}
+*/
+
+/* 3 - background-origin: ; 
+ولها ثلات قيم  
+background-origin:content-box ; 400*400 (المساحة الاساسية )
+background-origin:padding-box ; 500*500 (الاساسية مع البادينق)
+ background-origin: border-box ; 540*540 (الاساسية مع البادينق مع البوردر)
+
+*/
+/*
+
+400*400 (المساحة الاساسية )
+500*500 (الاساسية مع البادينق)
+540*540 (الاساسية مع البادينق مع البوردر)
+
+.one{
+    background: url(../images/background3.jpg) no-repeat;
+    height: 400px;
+    width: 400px;
+    padding: 50px;
+    border: 20px dotted yellow;
+    background-size: cover;
+    background-origin:content-box ;   400*400 (المساحة الاساسية )
+    background-origin:padding-box ;   500*500 (الاساسية مع البادينق)
+    background-origin: border-box ;   540*540 (الاساسية مع البادينق مع البوردر)
+     background-clip: content-box ;
+}
+  ضهرت مشكلة وهي انه الصورة ما بيشغل مساحته الاصلية وحلها ب  background-origin:content-box ; في ال
+  background-clip: content-box ;
+*/
+
+
+/* 4- Shaodow الظل 
+ First For Block Elements : >>  box-shadow:  ;
+
+box-shadow: h-shadow (x) , v-shadow(y) , blur(الضبابية), spread(الانتشار) , color(اللون) , inset(برا او جوا);
+قيم الابعاد تقبل القيم بالسالبة لتغيير الاتجاه 
+القيمة الافتراضية : >> box-shadow: none ;
+
+.one{
+    width: 400px;
+    height: 400px;
+    background: yellow;
+    margin: 200px auto;
+    box-shadow:1px 1px  10px 5px  #222 ,-2px -2px  10px 5px  #999 inset;
+
+}
+
+
+
+Second For Inline Elements : >> 
+
+text-shadow: h-shadow(محور اكس) v-shadow(محور واي) blur(الضبابية) color; ما بتاخد انتشار او برا وجوا
+
+القيمة الافتراضية : >> text-shadow: none ;
+
+span{
+    width: 50px;
+    font-size: 20px;
+    color: aqua;
+    text-shadow: 2px 5px 2px #222 , 3px 7px 2px #3980eb ;
+    
+
+}
+
+*/
+
+/* 5- Gradient >> تدرج الالوان 
+تنقسم الى نوعين وهما 
+1- linear >> خطي 
+2- radial >> دائري
+
+First >> linear 
+
+ background:linear-gradient(diriction, first color ,third color,+... ) ; اقل قيم هي 3 قيم 
+.one{
+    width: 400px;
+    height: 400px;
+    margin: 200px auto;
+    border: 1px solid #444;
+    background: -moz-linear-gradient(top right ,white, yellow , green ,red ,blue,white) ; 
+
+Second is >> radial 
+have 3 value 
+1- circle >> دائرة
+ background: -moz-radial-gradient(circle ,white, yellow , green ,red ,blue,white)
+
+ 2- closest-corner >>  بتبدا من الجانب الاقرب الى حسب الابعاد الي ماخدها
+background: -moz-radial-gradient(20% 50%,closest-corner ,white, yellow , green ,red ,blue,white) ;
+
+3- farthest >> بتعمل تدرج على المدى البعيد  
+ background: -moz-radial-gradient(20% 50%,farthest-corner ,white, yellow , green ,red ,blue,white) ;
+
+ .one{
+    width: 400px;
+    height: 400px;
+    margin: 200px auto;
+    border: 1px solid #444;
+    background: -moz-radial-gradient(circle ,white, yellow , green ,red ,blue,white)
+    background: -moz-radial-gradient(20% 50%,closest-corner ,white, yellow , green ,red ,blue,white) ;
+    background: -moz-radial-gradient(20% 50%,farthest-corner ,white, yellow , green ,red ,blue,white) ;
+}
+}
+
+*/
+
+
+/* 6- text-overflow  
+overflow:hidden;وهي بتنكتب بعد ال 
+
+الها قيمتين :
+1- text-overflow :clip;  وهي الافتراضية الي بيضل الكلام محذوف الي خراج المساحة
+
+2- text-overflow: ellipsis; بتعمل تلات نقاط الكلام المحذوف ...
+
+.one{
+    margin: 100px auto;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    border: 1px solid #000;
+    text-overflow: ellipsis;
+}
+*/
+
+
+
+
+
+
+/*
+ 7- transform 2D >> 
+
+
+ 1-transform: tranlate(x,y) ;  >> hero img  تستخدم في 
+
+ 2- transform: rotate (10deg) ; >> لف العنصر حولين نفسه 
+ بتاخد القيم بالسالبة 
+
+.one{
+    margin: 100px auto;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+    background: #222;
+    border: 1px solid #222;
+    border-radius: 40%;
+    transform: rotate(60deg) ;
+
+ 3-  transform: scale(x,y) ; >> تستخدم لتكبير او تصغير الحجم المطلوب حسب القيم المدخلة
+ القيمة المدخلة يتم ضربها في ابعاد الحجم الطبيعي 
+
+  .one{
+    margin: 100px auto;
+    padding: 10px;
+    width: 100px;
+    height: 100px;
+    background: #222;
+    border: 1px solid #222;
+    transform: scale(2) ;  يتم ضربها في البعدين 
+    transform: scale(1.5,2) ;  هان كبرنا 
+    transform: scale(0.5,1) ; وهان صفرنا للعرض والطول زي ما هو لانه انضرب ب 1
+}
+
+4- transform:skew() ,هو يعني انحراف العنصر على محور اكس او محور واي 
+لا يقبل الا قيمتين دايما وهذا شرط ةاذا حطيت قيمة وحدة فقط فانه سوف يعتبرها قيمة واحدة فقط مش قيمتين 
+
+transform:skew(20deg,10deg); >> value for x and for y
+
+transform:skew(20deg); >> the value for x not for all
+
+
+
+5- transform: matrix(scale X , skew Y ,skew X ,scale Y , translate X , translate Y);
+
+القيم تكتب من دون الوحدة وهذا شرط عشان تشتغل 
+
+
+.one{
+    margin: 200px auto;
+    width: 100px;
+    height: 100px;
+    background: #222;
+    border: 1px solid #222;
+    transform: matrix(1, 0, 0, 1, 20,100);
+
+}
+
+
+
+
+
+*/
+
+/*
+ transform 3D  >> (x, y ,z )  2D هي نفسها ال
+Z ولكن بزيادة عنها محور 
+transform: tranlate(x,y,Z) ; >> 
+x >> محور اكس
+y >> محور واي 
+z >> محور باتجاه الشاشة نفسها بتقرب من المستخدم 
+ 3D بنستخدم معاه منظور 
+perspective: 440px; >> 3Dيوضع للعنصر الاب مش الابن ويستخدم لكل اشكال ال
+
+EX >> 
+.one{
+    margin: 200px auto;
+    width: 300px;
+    height: 200px;
+    background: #222;
+    border: 1px solid #222;
+   
+}
+.one:hover{ 
+    transform: translatez(400px); 
+   }
+
+
+2-  transform: rotateZ(deg)
+حسب الرياضيات z وهو بيتم تحريكه حسب محور 
+
+.one{
+    position:absolute ;
+    margin: 100px auto;
+    width: 100px;
+    height: 100px;
+    background: #222;
+    border: 1px solid #222;
+   transform: rotateZ(10deg);
+}
+
+3-transform: scaleZ() rotateY(deg); 
+
+transform: scaleZ() rotateY(deg); ما بتشتغل الا بوجود الروتيت
+
+.one{
+    margin: 100px auto;
+    width: 100px;
+    height: 100px;
+    background: #222;
+    border: 1px solid #222;
+   transform:scaleZ(5) rotateY(20deg);
+}
+*/
+
+/* 
+
+1- perspective: 880px; 3D وهي منظور ال
+ بفعله للاب لما بدي اشتغل على الابعاد التلاتية الابعاد 
+
+2-  perspective-origin: x  y; >> ,هو من وين انت بدك تشوف الشكل تبعك 
+هذه القيمة بتنعطي للاب مش للابن 
+ex >>
+    perspective-origin: top left ; يعني من اليسار العلوي 
+    perspective-origin: bottom right ; من اليمين السفلي 
+
+*/
+
+/*  
+transform-origin: X Y ; >> تعني انت من وين بدك  العنصر يتحرك من اي اتجاه 
+الاتجاه المضاف بيضل تابت وما بيتحرك 
+ex >>
+    
+.one{
+    margin: 200px auto;
+    width: 100px;
+    height: 100px;
+    background: #222;
+    border: 1px solid #222;
+    transform-origin:bottom right ; >> هذه النقطة بتضل تابتة والعنصر بيدور انطلاقا من هذه النقطة 
+    transform: translate(100px,100px  ) rotate(100deg);
+}
+
+
+*/
+
+/* 
+transform-style: ;3d يتحكم في الية عرض العناصر ل 
+له قيمتين
+   transform-style: flat; >>  اشكاله مسطحة لا تحافز على الابعاد التلاتة 
+   
+    transform-style: preserve-3d; 3D يحافظ على اشكال ال
+
+    
+.parent{
+    
+    perspective: 600px;
+    margin: 100px auto;
+    width: 500px;
+    height: 500px;
+    background: #222;
+    transform: rotateX(40deg) rotateZ(2deg);
+    transform-style: preserve-3d;
+}
+
+
+.child1{
+    width: 200px ;
+    height: 200px;
+    background: red;
+    transform: translateZ(30px) rotateX(50deg)
+    
+
+}
+
+.child2{  
+    width: 300px ;
+    height: 200px;
+    background: rgb(0, 21, 255);
+    transform: translateZ(30px) rotateY(50deg)
+}
+    
+*/
+
+
+/* 
+backface-visibility: ;
+
+
+.parent{
+    perspective: 500px;
+    transform-style: preserve-3d;
+    position: relative;
+    width: 600px;
+    margin: 50px auto;
+    transition: all 1s;
+}
+
+
+p{
+    position: absolute;
+    width: 600px;
+    height: 400px;
+    font-size: 30px;
+    color: aliceblue;
+    margin: 0 ;
+    backface-visibility: hidden; /*مسئولة عن اخفاء الخلفية عند الدوران 
+}
+
+.frontface{
+    background: red;
+}
+.backface{
+    background:gray;
+    transform: rotateY(180deg);     /*بنعمل دوران للخلفية عشان لما تنقلب تكون بالاتجاه الصحيح 
+}
+
+
+.parent:hover{
+    transform: rotateY(180deg);
+}
+
+
+*/
+
+
+/* 
+resize >> وتعني الاتاحة للمستخدم التكبير والتصفير بنفسه 
+textarea  تستخدم اكثر شي في ال
+ resize:both  القيمة الافتراضية هي اااحة توسيع وتصفير المساحة وهي 
+
+resize:vertical;  >>> توسيع بالطول فقط
+
+resize:horizontal; >>> توسيع بالعرض فقط
+
+resize:none; >>> اللغاء التوسيع والاعتماد على المساحة المضافة فقط 
+
+textarea{
+    display: block;
+    margin: 30px auto;
+    resize:none;
+}
+*/
+
+
+/* outline-offest >>border and outline وهو المسافة بين ال 
+
+
+.one{
+    width: 100px;
+    height: 100px;
+    margin: 100px auto;
+    border: 2px green solid;
+    outline: 2px yellow solid;
+    outline-offset: 30px;
+}
+*/
+/* box-sizing >> للتحكم في المساحة المساخدة بينعطى للبادي او للاب عشان لما ياخد بوردور او بادينك
+ما يتجاوز المساحة الي ماخدها 
+
+لها قيمتين وهم 
+box-sizing:border-sizing; >>> المساحة تكون نفس ما هي من دون زيادة لو اخدت بادينك او بوردر
+
+box-sizing:content-sizing; >>> القيمة الافتراضية بيغير المساحة لما ياخد بوردر او بادينك 
+
+.parent{
+    width: 500px;
+    height: 800px;
+    margin: 100px auto;   
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.child1{
+    background: red;
+    width: 50%;
+    float: left;
+    padding: 30px;
+}
+
+.child2{
+    background: gray;
+    width: 50%;
+    float: left;
+}
+
+*/
+
+
+
+
+/* 
+transistion : ;
+بيتنقسم لاربع انواع :
+اولا سيتم اخد نوعين وهم 
+transition-property:  ; >>> نكتب اسم الخاصية هنا
+transition-duration: ;  >>>  الوقت المراد تغييره 
+ممكن نجمع الخاصيتين مع بعض 
+   transition: background 1s, width  1s,  height 3s;
+اذا اردنا تحديد كل الخصائص بنستخدم : >> transistion :all ;
+
+النوع التالت وهو 
+transition-timing-function: ; وهو شكل التغيير وسرعته كيف هيكون 
+له 5 انواع وهم:
+transition-timing-function:linear ;  >> وهو السرعة نفسها وهي القيمة الافتراضية 
+transition-timing-function:ease ;    >>  هيبدا بشكله الطبيعي وهيسرع بالمنتصف وهيبنتهي بشكله الطبيعي 
+transition-timing-function:ease-in ; >>  هيبدا بالراحة وهيسرع باقي الطريق
+transition-timing-function:ease-out; >> هيبدا بسرعة وهيصير طبيعي اخر الطريق
+transition-timing-function:ease-in-out ;  >>  يبدا بالراحة وهيبتهي بالراحة باقي الطريق سريع 
+
+النوع الرابع هو 
+transition-delay: ; وهو يعني انه العنصر هيتاخر عن التغيير المفروض عليه وهيبتقل بالوقت الطبيعي له 
+transition-delay: 5s ;  >> يعني بعد 5 تواني ابدا 
+
+نقدر نكتب الخصائص مع بعض في نفس السطر 
+
+transition: proprety , duration , timing-function , delay  ;
+
+transition: all 3s ease 3s ; 
+
+
+.one{
+    width: 200px;
+    height: 200px;
+    margin: 100px auto;
+    background: red;
+    transition: background 1s, width  1s,  height 3s;
+    transition-timing-function:ease-in-out ;
+    transition: all 3s ease 3s ; 
+}
+
+.one:hover{
+    background: yellow;
+    width: 400px;
+    height: 400px;
+}
+*/
+
+
+/* 
+animation >> 7 خصائص للانيمشين
+1- animation-name: ;
+2- animation-duration: ;
+3- animation-timing-function: ;
+4- animation-iteration-count: ;
+5- animation-delay: ;
+6- animation-direction: ;
+7- animation-fill-mode: ;
+8- animation-play-state: ;
+
+@keyframes لاستدعاء الانيمشين ب
+
+@keyframes الاسم المعرف {
+
+    from{} >> من 
+
+    to{}الى
+}
+لو بدي اضيف اكثر من 
+from , to 
+استخدم بالنسبة المئوية 
+@keyframes{
+ 0%{}
+ 25%{}
+ 50%{}
+ 75%{}
+ 100%{}
+ }
+ex:
+
+@keyframes change{
+  0%{
+      background: rgb(40, 37, 77);
+      width: 300px;
+      height: 300px;     
+    }
+    25%{
+      background:rgb(225, 192, 5);
+      width: 600px;
+      height: 600px;    
+    }
+    50%{
+      background: rgb(37, 77, 43);
+      width: 300px;
+      height: 300px;     
+    }
+    75%{
+      background:rgb(115, 5, 225);
+      width: 600px;
+      height: 600px;    
+    }
+    100%{
+      background:rgb(225, 5, 5);
+      width: 600px;
+      height: 600px;    
+    }
+
+}
+
+بدون تعريف الاسم الانيمشيت مش هيشتغل 
+
+نضع الخصائص في الاكلاس او العنصر ونقوم تعريف بها عن طريق 
+
+animation-name: ; >>>@keyframes اداة الربط بينها وبين ال
+animation-duration:3s ; >> لتحديد الوقت الي هيصير فيه التاحير 
+بدون الحاجتين هدول الانيمشسين مش هيشتغل بالمرة 
+
+3- animation-timing-function: ;>>> وهو نفس الي في الترانزيشن 
+له خمس قيم :
+animation-timing-function:linear ;  >> وهو السرعة نفسها وهي القيمة الافتراضية 
+animation-timing-function:ease ;    >>  هيبدا بشكله الطبيعي وهيسرع بالمنتصف وهيبنتهي بشكله الطبيعي 
+animation-timing-function:ease-in ; >>  هيبدا بالراحة وهيسرع باقي الطريق
+animation-timing-function:ease-out; >> هيبدا بسرعة وهيصير طبيعي اخر الطريق
+animation-timing-function:ease-in-out ;  >>  يبدا بالراحة وهيبتهي بالراحة باقي الطريق سريع 
+
+4- animation-iteration-count: ; >> وهو تكرار كم مرة هذا الانيميشن هيتكرر 
+
+ animation-iteration-count:infinite ;  >>> هيشتغل الى مالانهاية
+
+5- animation-delay: ; >>> مدة هيتاخرها وبعدها يشتغل
+
+6- animation-direction: ; >> الاتجاه الي هيبدا منه 
+لها اربع قيم 
+animation-direction:normal ; >>  القيمة الافتراضية وهو الاتججاه الطبيعي
+animation-direction:reverse ; >> الاتجاه معكوس عكس الطبيعي
+animation-direction:alternate ; >> الاتجاه رايح جاي بشمله الطبيعي
+animation-direction:alternate-reverse ; >> رايح جاي بشكله المعكوس 
+
+
+7- animation-fill-mode: ; >>لها اربع قيم
+animation-fill-mode: none; >> القيمة الافتراضية
+animation-fill-mode: forwards; بيتثبت عند اخر خاجة انتهى عندها
+animation-fill-mode: backwards;  animation-delay: ; بيبدا من الاول وما بيراعي ال
+animation-fill-mode: يعني بيثبت عند اخر اشي ولبلدا من اول اشي  both;backwards + forwards دمح خاصية ال 
+animation-delay: ; وما بيراعي لل 
+
+8- animation-play-state: ; >> لها قيمتين:
+  
+  animation-play-state: running; >>> زهي القيمة الافتراضية انهيضل شغال
+  animation-play-state: paused;  >>>  تعني انه الانيشمين يقف
+hover  تسخدم هذه الخاصية في ال 
+لما اشاور على الانيشمين الانيمشين يقف 
+
+.one{
+     width: 200px;
+    height: 200px;
+    margin: 100px auto; 
+    background: #fff; 
+    animation-name:change ;
+    animation-duration:3s ;
+    animation-timing-function:ease-in-out ;
+    animation-iteration-count:infinite ;  
+    /* animation-delay: 2s; 
+    animation-direction:normal ;
+    animation-fill-mode:forwards; 
+    animation-play-state: running;
+    outline-offset: 2px;   
+}
+.one:hover{
+     animation-play-state: paused; 
+}
+    
+@keyframes change{
+  0%{
+      border: 3px rgb(4, 255, 38) solid;
+      outline:  3px rgb(4, 163, 255) solid;   
+    }
+    25%{
+      border: 3px rgb(4, 163, 255) solid;   
+       outline: 3px rgb(255, 4, 188) solid;   
+    }
+    50%{
+      border: 3px rgb(255, 4, 188) solid;   
+    }
+    100%{
+    
+       border: 3px rgb(0, 4, 255) solid;  
+    }
+
+}
+
+*/
+
+
+
+/*
+ coulmns >> وهي تقسيمات الصفحة 
+ تنقسم الى 5 اقسام وهي 
+ 1-  column-count: ; >> تعني كم عمود بدك تقسم الصفحة
+ 2-  column-gap:10px ;   >> بتحدد المساحة بين كل عمود وعمود 
+ 3-  column-rule: 1px solid green; >> بيعمل حاجز بيشبه البوردور وبتاخد نفس خصايص البوردر
+ 4-  column-span:all ; >>span لو بدي اضيف اشي تاني في نفس الديف وما بدي ياه يتقسم عواميد مع باقي الديف باعطيه 
+
+ 5-  column-width:200px ; >> التحكم في عرض كل عمود اذا تجاوز العرض الحد بالنسبة للعواميد فانه بيحذف عواميد تلقائيا 
+
+ .two{
+    column-count: 5; 
+    column-gap:10px ;
+    column-rule: 2px solid green;   
+    column-width:500px ;  
+}
+h1{
+column-span: all;
+}
+
+  */
+
+
+
+/* 
+flexbox  شرح ال 
+flex-box بنشغل ال  
+display:flex;باعطائه للعنصر الاب الي ماسك عناصر  الي بدي اعمللهم فليكس بوكس
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+flex-box خصائص ال 
+
+  1-
+flex-diriction: ; >>> تكتب في عنصر الاب وليس الابناء
+ولها عدة خصائص :
+1-flex-direction: row; >> حسب اتجاه الصحيح  Xوهي القيمة الافتراضية وهي بترتب الموقع حسب اتجاه على محور 
+2-flex-direction: row-reverse; >> وهي عكس الاقتراضي بتبدا من الاتجاه العكسي 
+3-flex-direction: column;  >> Y بتبدا المحتوى لكن على محور 
+4-flex-direction: column-reverse;  >> Yبتعكس المحتوى على محور 
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ 2-
+flex-grow: ; >> تكتب للابناء وليس للاب 
+وهو يستخدم لتكبير محتوى العنصر بالنسبة للشاشة او للاب 
+
+.first{
+    flex-grow: 1; >> نصف العنصر الي بالنص
+}
+.second{
+    flex-grow: 2; >> يعني ان هذا العنصر سيكون بمساحة العنصرين الي قبليهم 
+}
+.third{
+    flex-grow: 1; >>  نصف العنصر الي بالنص
+}
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ 3-
+flex-shrink: ; >>> توضع للابناء
+ويستخدم لتحديد مين العغنصر لما المستخدم هيصغر الشاشة هيختفي اول الي بياخد قيمة اكبر بيكون درجة اختفاءه
+عند تصغير الشاشة اسرع من العناصر التانية 
+
+.first{
+    flex-shrink: 1; >> 
+}
+.second{
+    flex-shrink: 3; >> 
+}
+.third{
+    flex-shrink: 1; >> 
+}
+
+ flex-grow: ; ملاحظة ما بيشتغل مع 
+flex-grow: بتصغرهم بالتساوي
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+3-
+flex-wrap:  ; تعطى للعنصر الاب 
+وتعني الخاصية ان لما الشاشة تصغر عن اي عنصر فانه ينزل لتحت الشاشة او ينزل سطر جديد
+لها 3 قيم 
+flex-wrap: wrap; >> لما مساحة الشاشة بتصغر العنصر الي صغر عليه ينزل لتحت العناصر 
+flex-wrap: nowrap; >>flex-grow يعني لما المساحة تصغر ما ينزل ويضل يصغر من العناصر التانية بالتساوي كانه بيشتغل على 
+flex-wrap: wrap-reverse; >> وهو لما المساحة تصغر عن العنصر فان العنصر الي من الاتجاه العكسي هو الي ينزل مش الي صغر عليه
+
+///////////////////////////////////////////////////////////////////////////////////////////////
+
+4-
+flex-basis  هي تعطى للابناء
+min-width وهي تستخدم بدلا من ال
+والفرق ان 
+min-width  >>> عند تصغير الشاشة بيعطى سكرول لعرض باقي الشاشة الي صغرت الشاشة عليه
+
+flex-basis >>> فما بيعمل سكرول wrap - grow -shrink بيصغر بالتساوي او حسب الخصائص الي فوق 
+
+وسيتم شرحها قريبا min-heigth: ; تستخدم بدلا من 
+
+/////////////////////////////////////////////////////////////////////////////////////////
+تعليم الاختصار لكل خصائص الفليكس
+flex: flex-grow , flex-shrink , flec-basis الخصائص الي بتنعطى للابناء
+EX:
+flex: 1 0 100px;
+flex-flow : flex-diriction , flex-wrap >> الخصائص الي بيتنعطى للاب 
+EX:
+flex-flow: row nowrap;
+
+flex-flow مع flex-basisعلاقة ال
+flex-flow is row >>> flex-basis intial is for width
+flex-flow is column >> flex-basis initial is for heigth
+في حال كان الفليكس دايركشن للصفوف فان الفليكس بايسز للعرض 
+وفي حال كان الفليكس دايركشن للاعمدة يعني كولم بيمون الفليكس بايسز للطول
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////
+
+5- justify content -- align-item and axis
+   
+   if flex-flow is row >> 
+                        main axis is  a   (ففي محور س)
+                        cross axis is a ( Y راسي محور )
+
+   if flex-flow is column >> 
+                        main axis is a (راسي )
+                        cross axis is a (افقي) 
+    
+justify-content: ;  >> لها 5 قيم                
+justify content is following a main axis دائما تتبع المين اكسز    
+ فانه التغييرات ستكون على المحور الافقيflex-flow:row; اذا كانت ال  
+1-  justify-content: flex-start;     >> بيبدا العناصر من البداية
+2-  justify-content: flex-end;       >> بيحط العناصر في النهاية 
+3-  justify-content:center;          >> بيحط العناصر في المنتصف
+4-  justify-content: space-around;   >> بيعمل مسافات متساوية بين كل عنصر وعنصر
+5-  justify-content: space-between;  >>  بيبدا عناصر من البداية وعناصر نت النهاية وبيمركز عناصر في المنتصف حسب الترتيب
+------------------------------------------------------------
+justify content is following a main axis دائما تتبع المين اكسز    
+ فانه التغييرات ستكون على المحور الراسيflex-flow:column; اذا كانت ال 
+ 
+1-  justify-content: flex-start;     >> بيبدا العناصر من البداية
+2-  justify-content: flex-end;       >> بيحط العناصر في النهاية 
+3-  justify-content:center;          >> بيحط العناصر في المنتصف
+4-  justify-content: space-around;   >> بيعمل مسافات متساوية بين كل عنصر وعنصر
+5-  justify-content: space-between;  >>  بيبدا عناصر من البداية وعناصر نت النهاية وبيمركز عناصر في المنتصف حسب الترتيب
+
+align-item:  ; >> cross axis وهو دائما بيتبع ال
+
+if flex-flow is row >> 
+                        main axis is  a   (ففي محور س)
+                        cross axis is a ( Y راسي محور )
+
+if flex-flow is column >> 
+                        main axis is a (راسي )
+                        cross axis is a (افقي)
+
+align-item
+فان التاتير سيكون على محور ص flex-row :row;عندما تكون 
+سيكون على محور ص  cross axis  لان ال
+
+1-  align-items: flex-start;  >>> سيبدا من البداية
+2-  align-items: flex-end;    >>> سيبدا من النهاية على محوؤ ص 
+3-  align-items: center;      >>> سيضعها في المنتصف 
+4-  align-items:stretch;      >>>  سيعمل استطالة على العناصر اذا ما كانو ماخدين ارتفاع
+5-  align-items:baseline;     >>> بيعتمد على المحتوى ووضيفته ان يخلي كل اخر محتوى على نفس الخط 
+------------------------------------------------------------------------------------------------
+
+
+justify-content + align-item ممكن استخدم مع بعض 
+
+justify-content + align-item >>> تعطى للعنصر الاب وليس الابناء
+
+flex-flow: row;>>>>>>>>>>>>
+justify-content:center; >>>>>>>>>>>> سينتج منه ان العنصر سيكون بمنتصف المحتوى بالظبط لان العنصر اخد نصف 
+align-items: center;    >>>> المحور السيني ونصف المحور الصادي  
+
+if flex-flow is row >> 
+                        main axis is  a   (ففي محور س)
+                        cross axis is a ( Y راسي محور )
+
+if flex-flow is column >> 
+                        main axis is a (راسي )
+                        cross axis is a (افقي)
+
+
+
+align-self: ; >>> وهو للتحكم باتجاه بعنصر بدون غيره 
+align-self: ; >>> يعطى للابن وليس للاب
+
+align-content:  ; >>> wrap يكون ماخد flex-flow  عشان تشتغل لازم ال
+لان خصائصها متربطة فيها لما الشاشة تصغر بتشتغل  wrap بتاخد نفس القيم الي فوق وبياخدها الاب وما بتشتغل الا بوحدود 
+
+footer +header تستحدم اكثر اشي في 
+في حال الشاشة صغرت 
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+6- order:  ; >> بياخده عناصر الابناء
+ وهو ترتيب العناصر حسب الترتيب الرقمي 
+يقبل القيم السالبة 
+
+
+
+
+.content{
+    width: 100%;
+    max-width: 960px;
+    margin: auto;
+
+}
+.flex-container{
+    background: #fff;
+    display: flex;   
+    flex-flow: row;
+   
+     
+}
+.item{
+    flex: 0 0 150px;
+    height: 120px ;
+    width: 100px;  
+}
+
+.first{
+    background: red;    
+    order: 4;
+}
+.second{
+    background: #f50;  
+    align-self: center; 
+    order: 1;
+}
+.third{
+    background: green; 
+    order: 3;
+}
+
+////////////////////////////////////////////////////////////////////////////////////////////////
+
+                                           flex تطبيقات على ال
+
+                 
+.layout{
+    display: flex;
+    flex-flow: column;
+    width: 960px;
+    height: 600px;
+    border: 1px solid black;
+    margin: 10px auto;
+}
+
+header,footer{
+    background: black;
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+   
+}
+
+main{
+    display: flex;
+    flex-grow: 1;  >> غشان ياخد اكبر مساحة يقدر ياخدها 
+    /* flex-direction: row; 
+    text-align: center;
+   
+}
+
+
+.content{
+    display: flex;
+    background: tan;
+    padding: 30px;
+    flex-grow:15;
+    order: 5;
+    justify-content: center;
+    align-items: center;
+}
+.content p{
+
+ background: rgb(82, 37, 137);
+ color: #fff;
+width: 100px;
+height: 100px;
+line-height: 100px;
+}
+
+.sidebar{
+    padding: 30px;
+    background: red;
+    flex-grow:0.1 ;
+    order: 1;
+}
+
+
+
+.links{
+    padding: 30px;
+    background: yellow;
+    flex-grow: 0.1;
+    order: 9;
+}
+
+*/
+               
+
+
+
+/* 
+Css grid  شرح ال 
+ وهو لتقسيم شاشة الموقع عشان تناسب كل انواع الشاشات من احهزة مختلفة 
+ يسهل تصميم الموقع قبل البدا في تنفيذه بواسطه صفوف واعمدة
+
+display: grid; >> ويقدر يفهم انه في اوامر اله grid  بتضيفها للعنصر الاب عشان نشغل ال
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////
+
+grid-template-columns: repeat(3,1fr) ; >> لتقسيم الموقع الي عواميد فيها يتم التحكم في العرض لكل جزء
+repeat(3,1fr) repeat(بالتساوي -عدد العواميد )   >> طريقة التقسيم 
+grid-template-cloumns: 30% 10% 20%; >>  او بنستخدم بالنسبة المئوية 
+
+grid-template-rows: repeat(5,1fr); >>> للتحكم في الصفوف وبها يتم التحكم في الارتفاع 
+repeat(3,1fr) repeat(بالتساوي -عدد االصفوف)   >> طريقة التقسيم 
+grid-template-rows: 30% 10% 20%;  >>> او بنستخدم بالنسبة المئوية 
+
+grid-auto-rows: minmax(200px,auto); >>> لو في كلام زايد عن المساحة تبعتها فاني بغمل هذه وبحدد 
+اقل قيمة يكون فيها ولو في زيادة تكون تلقائية هو يحطها من عنده 
+اول قيمة لو مافي زيادة بيثبت عليها اذا في زيادة بيزود حسب الاحتياج 
+
+//////////////////////////////////////////////////////////////////////////////////////////////////
+
+row-gap: 10px; >>> للمسافة بين الصفوف 
+column-gap: 10px; للمسافة بين الاعمدة
+gap:10px rows , 20px columns ; >>> لجمع الخاصتين مع بعض في كود واحد 
+
+////////////////////////////////////////////////////////////////////////////////////////////////////
+
+create nasted gridشرح ال  
+ من ضمن اللاب الرئيسي وبتكون هذه القريد الجديدة اب لابنائها وبتاخد الي بتاخده الاب الاساسي الي ماسك كل اشي  grid  داخل  grid  بنعمل 
+ .grid-item-nasted{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-auto-rows: minmax(50px,auto);
+    gap: 1px 2px ;
+
+}
+
+.grid-item-nasted > p{
+     text-align: center;
+    background: #222;
+    padding: 30px;
+    color: aliceblue;
+}
+    
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+شرح ال 
+grid-column-start: ;
+grid-column-end: ;
+
+grid-row-start: ;
+grid-row-end: ;
+
+الشرح :
+الموقع يبدا من عمود وصف البداية ويبدا من رقم 1 وهو البداية 
+ وكذلك الصف  line  وبعده   line  تستخدم هذه الخصائص لملأ المساحة حسب العواميد كل عمود اساسي قبله 
+ كل صف اساسي قبله لاين وبعده لاين 
+وهذه الطريقى لشغل حيز اكبر واوسع حسب اللاين بنقله ابدا من لاين كذا الي لاين كذا 
+
+grid-column-start: ;
+grid-column-end: ; 
+grid-column:1/4; >> الاختصار
+هذه لدمج الاعمدة يعني بالعرض 
+
+grid-row-start: ;
+grid-row-end: ;
+grid-row:1/4; >> الاختصار
+وهذه لدمج الصفوف ببعض يعني بالارتفاع 
+
+EXAMPLES:-
+FOR columns
+.grid-container  .grid-item.item-6{
+    grid-column-start: 4;
+    grid-column-end: 5;
+}
+
+.grid-container  .grid-item.item-5{
+    grid-column:1/4;
+}
+
+FOR rows
+.grid-container  .grid-item.item-6{
+    grid-row-start: 4;
+    grid-row-end: 5;
+}
+
+.grid-container  .grid-item.item-1{
+    grid-row:1/4;
+}
+
+///////////////////////////////////////////////////////////////////////////////////////////
+
+justify-items: ; >> ترتب العناصر افقيا ولها 3 قيم 
+
+justify-items: start;
+justify-items: end;
+justify-items: center;
+
+align-items: end; >> ترتب العناصر طوليها ولها 3قيم رئيسية 
+
+align-items: start;
+align-items: end;
+align-items: center;
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ grid area  شرح ال 
+وههي لترتيب مواقع كل جزء من الشاشة
+اولا نقسم الصفحة الى اجزائ مثل الهايدر +النافبار+الماين+الاسايد+الفووتر
+نسميهن كل على حدى ونستخدم معهم
+
+grid-area: ;
+ 
+header{
+    grid-area: header;
+}
+nav{
+    grid-area: nav;
+}
+
+grid-template-areas:  >> بنعرف هذه في كلاس الاب 
+وبنحط فيها تقسيمات الموقع 
+هذه التقسيمات انا بتحكم فيها 
+والاعمدة انا بتحكم فيها برضو 
+grid-template-areas: 
+"header header header header header"
+"nav nav main main main"   
+"aside . main main main" <<< >>>
+"footer footer footer footer ."
+;
+. لو بدي اسيب مكان فاضي بحط بدل الجزء نقطة  
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////
+CSS GRID تطبيق شامل كامل على درس 
+
+
+.grid-container{
+display: grid;
+gap: 10px;
+ grid-template-areas: 
+"header header header header header header"
+"aside aside main main main main"   
+"aside aside main main main main"
+"footer footer footer footer footer footer"
+;
+}
+
+.grid-container  >*{
+    text-align: center;
+  
+    padding: 30px;
+    color: #fff;
+}
+
+header{
+    grid-area: header;
+    background: green;
+}
+
+
+main{
+    grid-area: main;
+    background: #196ff4;
+}
+
+aside{
+    grid-area: aside;
+    background-color: bisque;
+}
+
+footer{
+    background: rgb(247, 66, 232);
+    grid-area: footer;
+}
+
+ul{
+
+    list-style:none ;
+}
+ li{
+    display: inline-block;
+    margin: 0 5px;
+ }
+
+
+*/
+
+
+/* 
+
+ Centering Elements in Css
+ to center elements :
+
+ 1-Horizantilly :
+
+ -inline level elements 
+
+ -block level elements 
+
+ -more than one block level elements
+ 
+ 2- Verticily : 
+
+ -inline level elements 
+    -single line 
+    -multiple lines 
+
+ -block level elements 
+    -know heigth of elements 
+    -unknow heigth of elements 
+    -use flexbox  
+
+3- Both Horizintal and Verticily 
+
+-element of known width and heigth 
+-element of unknown width and heigth  
+-use flexbox  
+-use grid 
+*/
+
+/* 
+First : Horizantilly
+   -inline level elements  >> اي عنصر انلاين حتى لو كان داخل عنصر بلوك بيتسنتر ب
+                              text-align:center;
+    
+    -block level elements >> margin: 0 auto ; >> auto يعني اقسم الشاشة نصين وحط العنصر في نصهم 
+
+
+    -more than one block level elements >> 
+                                           by flex >
+                                                    display:flex;    الاب بياخد 
+                                                    justify-content:center  ثم بياخد 
+
+                                            by text-align :center; >> للعنصر الاب 
+
+                                               display:inline-block; >> للعنصر الابن 
+
+                                            by margin :0px auto ;
+---------------------------------------------------------------------------------------------------------------
+
+Second is a : Verticily :    
+          inline >( single line ):
+                1- by padding 
+                2- line-heigth == heigth 
+               
+           inline > ( multiple lines ):
+                 1-padding  
+                 2- by taple +viricilly align:middle; >> يعني احط اللكلام من ضمن جدول وصفوف 
+                 3- by flex >>
+                              display:flex;
+                             +flex-diriction:column;
+                             +justify-contect;center
+
+
+            block level elements                          
+                  -know heigth of elements
+                             >> by position:realative; for parents and position:absolute; for child with top 
+
+                   -unknow heigth of elements  
+                              >> by same way
+
+                   -use flexbox  .
+                       by >> dispaly: flex;
+                       with flex-flow : column ;
+                       and justify-content: center ;
+
+
+________________________________________________________________________________________________________________________________________-
+-----------------------------------------------------------------------------------------------------------------------------------------
+Third is a : Both Horizintal and Verticily 
+
+         1-  element of known width and heigth  
+                  by >>>  hero image 
+
+         2-  element of known width and heigth        
+                  by >>>  hero image 
+
+         3-    use flexbox >>
+                 by   display:flex;
+                 and  flex-flow:row;
+                 and  justify-content:center;
+                 and  align-items:center;
+
+         4-   use grid  
+              by 
+              display :grid; >> in parent 
+              and margin :auto; >> in child
+              
+*/
+
+
+
+
+
+
+/*
+
+Medea Query  >> وهو جعل العناصر مناسبة لكل انواع الشاشات 
+    نستدعي الميديا كويري ب 
+@media screen 
+    >>> ونضيف الها خصائص  مثل 
+        >> ثم باقي الخصائص and  الاضافة بتكون ب  
+بنضيف اقل قيمة للعرض واكبر قيمة له 
+
+@media screen and (min-width:0px) and (max-width:500px) 
+
+بنضيف في الميديا كويري كلاس وعناصر وبنغير عليهم حسب كل شاشة 
+
+
+@media screen and (min-width:0px) and (max-width:500px) {
+    body{
+        background: rgb(0, 64, 255);
+    }
+
+
+شرح تطبيق  شامل على الميديا كويري    
+
+
+
+
+
+
+
+
+
+*/
+
+
+/* nav ul{
+    text-align: center;
+    list-style: none;
+    
+
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    font-size: 17px;
+    color: #fff;
+    background: #222;
+}
+
+a{
+ 
+    text-decoration: none;
+      color: #fff;
+      cursor: pointer;
+}
+
+
+.images{
+   text-align: center;
+
+
+}
+
+.images img{
+    width: 24%;
+}
+
+
+/* Taplet screen */
+/* @media screen  and (max-width:768px){
+    .images img{
+     width: 48%;
+}
+body{
+    background: #222;
+}
+nav ul li {
+    font-size: 15px;
+}
+
+   nav ul li a {
+    color: rgb(80, 157, 239);
+   } 
+} */
+
+
+
+
+/* phones screen */
+/* @media screen  and (min-width:0px) and (max-width:400px){
+    .images img{
+     width: 96%;
+     margin: 2% 0;
+}
+body{
+    background: #222;
+}
+
+
+  nav ul{
+   padding: 0;
+   margin: 0;
+  }
+   nav ul li{
+    font-size: 15px;
+     display: block;
+   }
+
+   nav ul li a {
+    color: rgb(93, 243, 88);
+   } 
+}  */
+
+
+
+/* 
+ width:100%; ملاحظة : لو بدي احط صورة وتكون تناسب كل انواع الشاشات بعطيها 
+ بشرط لو ما كانت الصورة نفسها اكبر من ابعاد الشاشة نفسها 
+
+ الصورة بتصير بتكبر وبتصغر بحيث تناسب كل احجام الشاشات 
+*/
+
+
+/* 
+ Selectors :
+  
+ 1- Combaintor selector :
+
+    - descedant Selector   >> = nasted كلاس جوا كلاس 
+     
+
+    - adjacent sibling  Selector  (+) >>> يعني هات كل اشي انت بتحدده  
+                                    div + p >> الي بعد الديف  p  يعني هات كل ال
+
+
+    - general sibiling  Selector  (~) 
+                                        div ~ p  >> يعني هات كل الكلاس او العناصر الي بعد هذا      
+                                        
+                                        
+    - dirict child Selector  (>) 
+                                        div > p   >> يعني هات الابن المباشر لهذا الاب 
+
+
+
+  2-Psuedo Classes Selectors :
+
+1-:any >> ويعني هات اي عنصر موجود في العناصر او الكلاسس 
+        يسنخدم لو بدي اجمع عنصر واحد متكرر في اكثر من مكان 
+
+    _moz_:any(div ,section, main , article) p {
+    
+    color: aqua;
+}
+
+2- checked : >> يصير تغيير  inputs تعني لما اضغط اختار في مدحلات ال
+   
+    input:checked{
+    width: 15px;
+    height: 15px;
+
+}
+
+3-disable : >> يعني مكات ما ينفع اني اكتب فيه اي اشي طول ما هو ماخد هذه القيمة 
+input:disabled{
+background: rgb(31, 248, 49);
+
+}
+
+  4-enabled  :
+عكس الي فوق يعني مكان مسموح اني اكتب فيه 
+
+  5-empty : يعني اشي فاضي اعمل عليه تغغير طول ما هو فاضي 
+
+
+  6- :hover >> يعني لما ااشاور  بالماوس يصيؤ تغيير
+
+  7- :active  >> يعني وانا ضاغط بالماوس يصير تاتير
+
+  8- :foucs  يعني لما اضغط على الاشي يصير تغيير يعني لما انقر يخدث التاثير
+
+
+  9- in-range >> 
+                         >>> وتعني لما اعطي مدخل حد معين من الارقام ويتجاوز الحد هذا يتغير عليه اشي  inputs  هذه الخصائص تستخدم في ال
+  10- out-of-range >> 
+
+input:in-range{background:green;}
+
+input:out-of-range{background:red;}
+
+.range{
+    width: 100px;
+    border: 0;
+    outline: 0;
+    padding: 12px;
+    font-size: 18px;
+}
+.range:in-range{
+    background: green;
+}
+
+.range:out-of-range{
+    background: red;
+}
+
+
+
+11- valid >>> 
+         >>>>> وتعني لما ادخل اشي غلط او صح يتغير المدخل
+12-invalid >>>
+
+.valid:valid{
+    background: rgb(245, 222, 222);
+
+}
+
+.valid:invalid{
+    background: rgb(229, 76, 29);
+
+}
+
+
+13- not() >> يساخدم لما اكون عامل تغغيرات لمحتوى اكثر من عنصر وبدي اسثتني عنصر من التغييرات هذه بعملها 
+
+p:not(.not){
+    color: brown;
+}
+
+
+14-placeholder-shown >> ما بتشتغل الا بوجود البلييس هولدر وهو الكلام المخفي وتخقتفي لما احط كلام يعني لما يختفي البلييس هولدر
+
+.holder:placeholder-shown{
+    background-color: aquamarine;
+}
+
+
+15- :root{} >> == html 
+
+16- required >>  ويعني مطلوب اجباري  html  يوضع في اجباري 
+17- optinal >> عكس اجباري وهو اختياري 
+
+18- user-select :none >> تمنع المستخدم من النسخ من المحتوى
+                     وتعني لما اضغط مرتين ورا بعض ينسخ  all    عكسها 
+
+--------------------------------------------------------------------------------------------
+
+1-first-child >>
+              >>> وتعني هات الابن الاول  او الاخر للاب 
+              ملاحظة لو ما كمان الابن الاول مش راح يشتغل والشرط هنا يكون الابن الاول للاب 
+  last-child >> 
+
+
+
+2-first-of-type >>
+               >>>>> وتعني هات الاول من نوعه او الاخر من نوعه   
+               ملاحظة لو ما كان الابن الاول برضو بياثر عليه لانه بينادي الاول من النوع مش الاول للاب 
+  last-of-type  >>
+
+
+3- selection >> يعني لما اجي انسح اشي من على الشاشة يتغير على العنصر الي بدي انسحه 
+
+------------------------------------------------------------------------------------------------------
+
+
+3-Psuedo Elements Selectors 
+
+
+
+
+
+*/
+
+
+.select::selection{
+    color: white;
+    background: green;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

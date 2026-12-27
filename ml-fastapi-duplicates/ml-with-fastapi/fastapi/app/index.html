@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام التنبؤ بأداء الطالب والذكاء الاصطناعي</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #1e293b;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        input, select {
+            padding: 10px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 0.95rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--primary-color);
+        }
+
+        .btn-submit {
+            grid-column: 1 / -1;
+            margin-top: 15px;
+            padding: 12px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #1d4ed8;
+        }
+
+        #result-box {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .success {
+            background-color: #dcfce7;
+            color: #15803d;
+            border: 1px solid #86efac;
+        }
+
+        .error {
+            background-color: #fee2e2;
+            color: #b91c1c;
+            border: 1px solid #fca5a5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>توقع معدل/أداء الطالب مع استخدام GenAI</h2>
+    <form id="predictionForm">
+        <div class="form-grid">
+            
+            <div class="form-group">
+                <label>التخصص (Major Category):</label>
+                <select id="Major_Category" required>
+                    <option value="Medical">Medical</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Business">Business</option>
+                    <option value="Arts">Arts</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>السنة الدراسية (Year of Study):</label>
+                <select id="Year_of_Study" required>
+                    <option value="Freshman">Freshman</option>
+                    <option value="Sophomore">Sophomore</option>
+                    <option value="Junior">Junior</option>
+                    <option value="Senior">Senior</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>المعدل السابق (Pre-Semester GPA):</label>
+                <input type="number" id="Pre_Semester_GPA" step="0.01" min="0" max="4" value="3.5" required>
+            </div>
+
+            <div class="form-group">
+                <label>ساعات استخدام الذكاء الاصطناعي أسبوعياً:</label>
+                <input type="number" id="Weekly_GenAI_Hours" step="0.5" value="10" required>
+            </div>
+
+            <div class="form-group">
+                <label>حالة الاستخدام الرئيسية (Primary Use Case):</label>
+                <select id="Primary_Use_Case" required>
+                    <option value="Copywriting/Drafting">Copywriting/Drafting</option>
+                    <option value="Research">Research</option>
+                    <option value="Coding">Coding</option>
+                    <option value="Studying/Summarizing">Studying/Summarizing</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>مهارة كتابة الأوامر (Prompt Engineering):</label>
+                <select id="Prompt_Engineering_Skill" required>
+                    <option value="Basic">Basic</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>عدد أدوات الذكاء الاصطناعي المستخدمة:</label>
+                <input type="number" id="Tool_Diversity" min="1" value="2" required>
+            </div>
+
+            <div class="form-group">
+                <label>اشتراك مدفوع (Paid Subscription):</label>
+                <select id="Paid_Subscription" required>
+                    <option value="true">نعم (True)</option>
+                    <option value="false" selected>لا (False)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>ساعات الدراسة التقليدية أسبوعياً:</label>
+                <input type="number" id="Traditional_Study_Hours" step="0.5" value="12" required>
+            </div>
+
+            <div class="form-group">
+                <label>مستوى الاعتمادية الملحوظ على الذكاء الاصطناعي (1-5):</label>
+                <input type="number" id="Perceived_AI_Dependency" min="1" max="5" value="3" required>
+            </div>
+
+            <div class="form-group">
+                <label>سياسة المؤسسة التعليمية:</label>
+                <select id="Institutional_Policy" required>
+                    <option value="Allowed_With_Citation">Allowed With Citation</option>
+                    <option value="Fully_Allowed">Fully Allowed</option>
+                    <option value="Banned">Banned</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>مستوى القلق أثناء الامتحانات (1-5):</label>
+                <input type="number" id="Anxiety_Level_During_Exams" min="1" max="5" value="2" required>
+            </div>
+
+            <div class="form-group">
+                <label>درجة الاحتفاظ بالمهارات (Skill Retention):</label>
+                <input type="number" id="Skill_Retention_Score" step="0.1" value="85.0" required>
+            </div>
+
+            <div class="form-group">
+                <label>مستوى خطر الإرهاق (Burnout Risk):</label>
+                <select id="Burnout_Risk_Level" required>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">حساب التنبؤ 🚀</button>
+        </div>
+    </form>
+
+    <div id="result-box"></div>
+</div>
+
+<script>
+    document.getElementById('predictionForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        const resultBox = document.getElementById('result-box');
+        resultBox.style.display = 'block';
+        resultBox.className = '';
+        resultBox.innerText = 'جاري التنبؤ... ⏳';
+
+        // تجميع البيانات المطابقة للـ StudentInput في FastAPI
+        const payload = {
+            Major_Category: document.getElementById('Major_Category').value,
+            Year_of_Study: document.getElementById('Year_of_Study').value,
+            Pre_Semester_GPA: parseFloat(document.getElementById('Pre_Semester_GPA').value),
+            Weekly_GenAI_Hours: parseFloat(document.getElementById('Weekly_GenAI_Hours').value),
+            Primary_Use_Case: document.getElementById('Primary_Use_Case').value,
+            Prompt_Engineering_Skill: document.getElementById('Prompt_Engineering_Skill').value,
+            Tool_Diversity: parseInt(document.getElementById('Tool_Diversity').value),
+            Paid_Subscription: document.getElementById('Paid_Subscription').value === 'true',
+            Traditional_Study_Hours: parseFloat(document.getElementById('Traditional_Study_Hours').value),
+            Perceived_AI_Dependency: parseInt(document.getElementById('Perceived_AI_Dependency').value),
+            Institutional_Policy: document.getElementById('Institutional_Policy').value,
+            Anxiety_Level_During_Exams: parseInt(document.getElementById('Anxiety_Level_During_Exams').value),
+            Skill_Retention_Score: parseFloat(document.getElementById('Skill_Retention_Score').value),
+            Burnout_Risk_Level: document.getElementById('Burnout_Risk_Level').value
+        };
+
+        try {
+            const response = await fetch('http://127.0.0.1:8000/predict/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(payload)
+            });
+
+            if (!response.ok) {
+                const errorData = await response.json();
+                throw new Error(errorData.detail || 'حدث خطأ في الخادم');
+            }
+
+            const data = await response.json();
+            resultBox.className = 'success';
+            resultBox.innerText = `النتيجة المتوقعة: ${data.prediction.toFixed(4)}`;
+
+        } catch (err) {
+            resultBox.className = 'error';
+            resultBox.innerText = `خطأ: ${err.message}`;
+        }
+    });
+</script>
+
+</body>
+</html>

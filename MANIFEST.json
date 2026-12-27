@@ -1,0 +1,218 @@
+[
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-1-Eban-Tbail-1320221861",
+    "slug": "assignment-01",
+    "status": "ok",
+    "head": "ea1e14c54dc4a05570b945e3ff83f9d382c59a8e",
+    "files": 3,
+    "bytes": 18531
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-2-Eban-Tbail-1320221861",
+    "slug": "assignment-02",
+    "status": "ok",
+    "head": "94112fd5898dc2cef00ac90c3b868e3f680fce1f",
+    "files": 2,
+    "bytes": 4573
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-2-Eban-Tbail-13202-",
+    "slug": "assignment-02-variant-a",
+    "status": "ok",
+    "head": null,
+    "files": 0,
+    "bytes": 0
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-2-Eban-Tbail-1320221861dff",
+    "slug": "assignment-02-variant-b",
+    "status": "ok",
+    "head": null,
+    "files": 0,
+    "bytes": 0
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-3-Eban-Tbail-1320221861",
+    "slug": "assignment-03",
+    "status": "ok",
+    "head": "877dfba4b07888a3118cab47e709b74ab1ab4bb7",
+    "files": 3,
+    "bytes": 34719
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-4-Eban-Tbail-1320221861",
+    "slug": "assignment-04",
+    "status": "ok",
+    "head": "c99b3082cb0850e8bfa02d26854d97f1dbabe0df",
+    "files": 7,
+    "bytes": 329711
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-5-Eban-Tbail-1320221861-",
+    "slug": "assignment-05",
+    "status": "ok",
+    "head": "c856240001a7c2b2b637e857529b444f747bafe9",
+    "files": 3,
+    "bytes": 8674
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-6-Eban-Tbail-1320221861",
+    "slug": "assignment-06",
+    "status": "ok",
+    "head": "56b451494a64cbcf30f3bb61f5dad28212913a97",
+    "files": 3,
+    "bytes": 10187
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-7-Eban-Tbail-1320221861",
+    "slug": "assignment-07",
+    "status": "ok",
+    "head": "ccf86ff07888c0e7e1dce44790abbbe6137bf970",
+    "files": 3,
+    "bytes": 21312
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-8-Eban-Tbail-1320221861",
+    "slug": "assignment-08",
+    "status": "ok",
+    "head": "740a45b35955157aa851bc088ce2a2c5d35379bf",
+    "files": 4,
+    "bytes": 2470
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-9-Eban-Tbail-1320221861",
+    "slug": "assignment-09",
+    "status": "ok",
+    "head": "fc3ecea99886e69b67c0e8b69009133ce8e33eb8",
+    "files": 4,
+    "bytes": 5259
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-10-Eban-Tbail-1320221861",
+    "slug": "assignment-10",
+    "status": "ok",
+    "head": "16ae899c24275593cb11499afae1d8f371859e72",
+    "files": 2,
+    "bytes": 9397
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Assigment-11-Eban-Tbail-1320221861",
+    "slug": "assignment-11",
+    "status": "ok",
+    "head": "79713e244e08e5359375e550f3bf7005a0a2a8fc",
+    "files": 9,
+    "bytes": 17488
+  },
+  {
+    "category": "university-assignments",
+    "repo": "midtirm-Eban-Tbail-1320221861",
+    "slug": "midterm",
+    "status": "ok",
+    "head": "e8a57239e11c285b2ad73b9ae1d5936bffd4da79",
+    "files": 2,
+    "bytes": 4097
+  },
+  {
+    "category": "university-assignments",
+    "repo": "Final-Project-Eban-Tbail-1320221861",
+    "slug": "final-project",
+    "status": "ok",
+    "head": "f6f6d61fe1a416e6f7388ff5389b730d2653271a",
+    "files": 33,
+    "bytes": 7858693
+  },
+  {
+    "category": "web-exercises",
+    "repo": "Html-course-",
+    "slug": "html-course",
+    "status": "ok",
+    "head": "547477d99dd91c561678dde9cb19668cf66cab2a",
+    "files": 21,
+    "bytes": 1467319
+  },
+  {
+    "category": "web-exercises",
+    "repo": "css-course",
+    "slug": "css-course",
+    "status": "ok",
+    "head": "4c73d43eb42132017172f6c6b6d1b23b948b6100",
+    "files": 21,
+    "bytes": 1467317
+  },
+  {
+    "category": "web-exercises",
+    "repo": "Templet1-for-Eng-Eban",
+    "slug": "template-01",
+    "status": "ok",
+    "head": "c348ee08d539342d61f265cd7f63ce0d801931c5",
+    "files": 48,
+    "bytes": 1202364
+  },
+  {
+    "category": "web-exercises",
+    "repo": "Templet2-In-Html-and-CSS",
+    "slug": "template-02",
+    "status": "ok",
+    "head": "cad2f631d6dd4ca4c6df33c79ed2f5859d0dd030",
+    "files": 24,
+    "bytes": 2087203
+  },
+  {
+    "category": "ai-exercises",
+    "repo": "AI-final-project-",
+    "slug": "ai-final-project",
+    "status": "ok",
+    "head": "93d83bd6bb8d6c8a5e12e3252179a62ddde7c7db",
+    "files": 3,
+    "bytes": 2657116
+  },
+  {
+    "category": "ml-fastapi-duplicates",
+    "repo": "Build-ML-model-with-FastAPI",
+    "slug": "build-ml-model-with-fastapi",
+    "status": "ok",
+    "head": "4493119cba90da3a37492d64e8fff54945fc8e53",
+    "files": 9,
+    "bytes": 10261130
+  },
+  {
+    "category": "ml-fastapi-duplicates",
+    "repo": "Build-ML-model-with-FastAPI-main",
+    "slug": "build-ml-model-with-fastapi-main",
+    "status": "ok",
+    "head": "becac354bcb9ef6996cb922421b88ee0ceee4c29",
+    "files": 9,
+    "bytes": 10260356
+  },
+  {
+    "category": "ml-fastapi-duplicates",
+    "repo": "ML-with-FastAPI-",
+    "slug": "ml-with-fastapi",
+    "status": "ok",
+    "head": "1509ee5aba4d73db2925a877b06f7ffc4adaf4d2",
+    "files": 17,
+    "bytes": 351430
+  },
+  {
+    "category": "external-examples",
+    "repo": "streamlit-fastapi",
+    "slug": "streamlit-fastapi",
+    "status": "ok",
+    "head": "02d61ab04c03e44ce512d35837c79bbc0cb2a213",
+    "files": 11,
+    "bytes": 7310
+  }
+]

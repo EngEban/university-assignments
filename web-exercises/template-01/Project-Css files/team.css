@@ -1,0 +1,82 @@
+
+/* team section */
+
+.team-item{
+    float: left;
+    width: 30%;
+    background: #e8e8e8;
+    padding: 40px 10px;
+    text-align: center;
+}
+.team-item.mg{
+    margin: 0 5%;
+}
+.team-item .team-img{
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+
+.team-item .team-img img{
+    width: 100%; /* team-item اخدت الصورة المكان كله تبع ابوها الي ماخد مساحة 90% من */
+}
+
+
+
+.team-item .team-info .team-info-title{
+    color: #111;
+    text-transform: capitalize;
+    margin: 12px 0;
+
+}
+
+.team-item .team-info .team-info-desc{
+    text-transform: uppercase;
+    color: #999;
+    font-size: 14px;
+   
+}
+
+
+
+.team-img-overlay{
+    position: absolute;
+    bottom: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0,0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+}
+
+.team-img-overlay a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    background: #7ba7ff;
+    color: #fff;
+    margin-left: auto;
+
+}
+.team-img-overlay a i{
+    line-height: 40px;
+}
+
+.team-item:hover .team-img-overlay{
+    opacity: 1;
+    visibility: visible;
+}
+
+
+.team-item.tb-effect{
+    z-index: 1; /* طلعناه فوق الباك جراوند تبعت التييم ايتم عشان الايفكت يشتغل*/
+}
+
+.team-item:hover .team-info .team-info-title{
+    color: #fff;
+}
+
+.team-item:hover .team-info .team-info-desc{
+    color: #6195ff;
+}

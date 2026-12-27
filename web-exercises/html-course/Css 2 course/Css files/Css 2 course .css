@@ -1,0 +1,1626 @@
+
+/* How to write in Css  */
+
+/* 
+Rule تسمى السيليكنور مع الخصائص تبعتها ب 
+proprety:value; declarition ه1ا السطر يسمى ب 
+ Selector {
+proprety:value; html  السيليكتور هي التاقات الي في لغة 
+proprety:value;
+proprety:value; بدون الفاصلة الي بالاحر الكزد مش هيشتغل
+proprety:value;
+proprety:value;
+ }
+*/
+
+
+
+
+
+
+
+
+/* First we will take the proprety  */
+/* proprety */
+/* 1-Background */
+
+/* 
+BackGrounds for Images 
+background-image: url();>> url() تعمل على وضغ خلفية كصورة باستهدام اتربيووت ال
+background-repeat: no-repeat; >> لعدم تكرار الصور علة اي محور 
+background-attachment: fixed; >> تعمل على جعل الصورة ثابتة في مكانها غير متحركة عند 
+   وهي الافتراضية scroll,,fixed الصعود او النزول ولها قيمتان 
+ background-position: x-px y-px  ; تحدد مكان الصورة على الشاشة اما بتحديدها بالبكسل 
+ او تحديد مكانها بالظبط 
+ center + top center + button center + top right + button right + top left + button left
+height: 400;>>>.
+                  لحجم الصورة
+width: 400; >>>.
+
+ممكن اعمل كل الخصائص في سطر واحد 
+background: red url(../images/learn1.png) no-repeat fixed 10px 200px ;
+*/
+/* p { */
+     /* color: aqua; */
+    /* background-color: rgb(76, 0, 255); */ /*    بتعمل لون للخلفية فقط هناك قيمة افتراضية وهي */
+     /* background-image: url(../images/learn1.png); */
+     /* background-repeat: no-repeat;  لعدم تكرار الصور */
+     /*background-attachment: fixed; /*عشان الصورة تنزل مع النزور لتحت او في الطلوع لفوق*/
+   /*  background-position: 10px 100px ;/* لتحديد موقغ الصورة اما بالبكسل او بتحديد مكانها بالظبط*/
+   /*  height: 400;
+     width: 400;
+     /* background: red url(../images/learn1.png) no-repeat fixed 10px 200px ; */
+
+/*  } */
+
+
+
+/* cssطرق التمييز في ال */
+/* 1-html   في  class باستخدام اتربييوت اسمه  */
+/* classممكن اكثر من عنصر في اللغة ياخدوه واذا غيرت بغير عليهم كلهم  */
+/*.name of class بنادي على الكلاسس ب  */
+
+ /*  .class بنادي على الكلاسس من خلال */
+
+
+
+/* width and hights */
+
+/*
+  width: 100; >>> يعني ان العرض تبعها 100 لكن هناك اقل قيمة واكبر قيمة 
+ min-width: 300; >>> يعني ان اصغر قيمة للعرض ستكون حتى لو كانت قيمة العرض العادية اقل 
+ max-width: 400; >>> يعني ان اكبر قيمة ستكون 400 لو كانت القيمة تبعت العرض اكبر من 400 سينك اعتماد 400
+
+height: 200;
+min-height: 300;  الارتفاع نفس الشيء نفس العرض
+max-height: 400;
+
+
+
+*/
+
+.one { background: red;
+     color: aqua;
+     width: 100;
+     min-width: none;
+     max-width: none;
+     height: 30;
+     min-height: none;
+     max-height: none;
+    } 
+
+
+button{
+     color: blue;
+     background: rgb(0, 255, 115);
+     width: 100;
+     min-width: none;
+     max-width: none;
+     height: 50;
+}
+
+
+
+/* margin and padding and border and outline */
+
+/* First is : Margin   وهو الهامش تبع العنصر*/
+/*  يعمل على تحريك العنصر من جميع الاتجهات او حسب الي بدك ياه */
+/* 
+ margin: 20px; سوف يحرك من جميع الاتجاهات 
+ margin: 20px 10px 40px 15px; Top , right , Button , Left 
+ margin: 50px 50px 40px; Top , Right+left , button 
+ margin: 50px 50px ; Top+button , right+left
+*/
+
+/* Second is : padding  تحريك العنصر */
+/*  وهو تحريك العنصر  في الشاشة  */
+/* 
+padding: 20px; سوف يحرك من جميع الاتجاهات 
+padding: 20px 10px 40px 15px; Top , right , Button , Left 
+padding: 50px 50px 40px; Top , Right+left , button 
+padding: 50px 50px ; Top+button , right+left
+*/
+
+/* padding and margin الفرق بين ال */
+/* 
+margin >> يقبل القيم السالبة 
+padding >> لا يقبل القيم السالبة
+
+margin >> تحريك العنصر عن عنصر 
+padding >> تحريك العنصر نفسه 
+*/
+
+/*Third is border : الاطار*/
+/* يمكن من خلاله عمل اطار للباك جراوند للعنصر المطلوب */
+/* 
+هناك عدة انواع لالاطارات منها 
+1- solid  >> وهو لون مصمت
+2- dotted >> منقط
+3- dashed >> مخطط
+4- double >> اطارين مصمتين ببعض 
+ممكن احدد اتجاه للبورد نفسه من اعلى او اسفل او يمين او يسار
+ border-bottom: ;
+ border-top: ;
+border-right: ;
+border-left: ;
+*/
+
+/* Four is : outline >> وهو اطار فوق الاطار الاصلي البوردور */
+/* له نفس خصائص البورد بالظبط */
+
+.two { color: blueviolet;
+     background: blue;
+     width:120;
+     height: 30;
+     margin: 20px;
+     padding: 20px ;
+     border: 10px green double ;
+    
+}
+
+
+/* The text proprety :  */
+/* 
+     text-align: center; >> مسؤول عن موقع النص نفسه في الشاشة
+
+     color: blueviolet; لون النص 
+     word-spacing: 10px; المسافة بين الكلمات 
+     letter-spacing: 5px; المسافة بين الحروف 
+     line-height: 2px ; الارتفاع بين الاسطر 
+     text-decoration: none; لازالة الخط من تحته Anchor tag  بيعمل خطوط وبزيل خطوط للنص يستخدم في  
+     text-transform: capitalize; لتكبير الحروف 
+     text-transform: lowercase; لتصفير الحروف 
+     text-transform: capitalize; لتخلي اول حرف من كل كلمة كبير 
+
+     overflow: hidden; >> لما يكون عندي كلام زايد عن الخلفية الي انا عاملها ما بيظهر
+     overflow: scroll; >> لما يكون كلام زايد بيعملي عجل عشان انزل واطلع بيه <<
+     بيعمل العجل ان كان هناك كلام زايد او لا 
+     overflow: auto;   >> لما يكون هناك زايد بيعمل العجل بس لما ما يكون هناك كلام زايد ما بيعمل العجل 
+
+
+
+
+*/
+
+
+.text{ 
+     text-align:top;
+     color: blueviolet;
+     word-spacing: 5px;
+     /* letter-spacing: normal; */
+     line-height: 2 ;
+     text-decoration:none;
+     text-transform: capitalize;
+     text-transform: lowercase;
+     text-transform: capitalize;
+    
+
+
+
+
+
+
+}
+ a{
+     color: blue;
+     text-decoration: none;
+}
+
+
+
+/*مباشرة Html وهو اتجاه الصفحة ويتم التعديل على diriction ملاحظة هناك استخدام  لل*/
+/* html{
+     direction: rtl;  >> للمواقع المعمولة باللغة العربية
+     direction: ltr; للمواقع باللغة الانجليزية
+} */
+
+html{
+     direction: rtl; 
+     direction: ltr;
+}
+
+
+/* 
+overflow: hidden; >> لما يكون عندي كلام زايد عن الخلفية الي انا عاملها ما بيظهر
+overflow: scroll; >> لما يكون كلام زايد بيعملي عجل عشان انزل واطلع بيه <<
+ بيعمل العجل ان كان هناك كلام زايد او لا 
+overflow: auto;   >> لما يكون هناك زايد بيعمل العجل بس لما ما يكون هناك كلام زايد ما بيعمل العجل 
+
+
+*/
+
+.over_flow{
+width: 100px;
+height: 100px;
+color: blue;
+background:green  ;
+overflow: hidden;
+overflow: scroll;
+overflow: auto;
+}
+
+/* Fonts Types >> انواع الخطوط */
+/* 
+
+font-family: ; >> بيغير نوغ الخطوط
+font-size:  ;  >> حجم الخط 
+font-weight: bold; >>  سمك الخط غامق
+font-weight: normal ; >> سمك الخط الطبيعي
+font-style: italic ; >> شكل الخط مايل 
+font-style: normal ; >> شكل الخط طبيعي
+
+
+
+*/
+
+.font{ 
+
+     font-family: 'Courier New', Courier, monospace;
+     font-size: 100;
+     font-weight: 100;
+     font-weight: bold;
+     font-style: normal;
+     font-style: italic;
+     
+}
+ 
+/*  lists >>>  */
+/* 
+list-style-type: none; >>> يتحكم في النقاط السودة الي جنب 
+list-style-image: url(); >>> يضع صورة بدل النقاط السودة لكن يجب تكون صغيرة
+list-style-position: inside ; ; >>>يتحكم في النقاط السودة الي جنب الليستت
+list-style-position:outside ;
+*/
+
+
+ol{
+text-align: 200px ;
+/* list-style-type:disc ; */
+/* list-style-image: url(); */
+list-style-position:inside ;
+
+}
+
+
+
+
+/* tables */
+
+/* 
+ 
+caption-side: top; >>>> للتحكم في مكان العنوان اعلى او اسفل 
+
+
+th{
+     vertical-align: middle; >>> للنحكم في مكان النص يالنسبة للاعمدة
+     
+}
+
+tr{
+   text-align: center; >> لوضع النص في نصف المربع بالزبط
+
+}
+
+
+
+
+*/
+
+
+table{
+width: 300;
+
+height: 300;
+
+caption-side: top;
+border: red ;
+
+}
+
+th{
+     vertical-align: middle;
+     
+}
+
+tr{
+  text-align: center;
+
+}
+
+
+
+/* Colors >> rgb */
+
+/* 
+r for red 
+g for green 
+b for blue 
+0 to f >> 0 to 9 and a to f >> a= 10 ,b=11 ,c=12 ...
+f is the strongest and 0 is weekest 
+#fff >> white color
+#000 >> black color
+
+#f00 >> red
+#0f0 >> green 
+#00f >> blue 
+
+*/
+
+/*
+
+ class and id 
+
+/*  
+class & id الفرق بين ال 
+
+CLASS
+1- class >> ممكن يتاخد نفس الكلاسس من كذا تاق وعنصر
+2- class >> ممكن الكلاس يقبل اكثر من قيمة يعني 
+3- class >> في التاقات class  يقبل التشابه في نفس ال
+4- class >> .class ب  css بنادي على الكلاسس في ال
+
+<p class=" test love kill food "> <p/> اكثر من قيمة للكلاس 
+
+ID 
+1- id >> واحد فقط  id  لكل تاق 
+2- id >> id  ما بيقبل اكثر من قيمة لكل 
+3- id >> id لا يقبل التشابه في نفس قيمة ال
+4- id >> #id ب id  بنادي على ال
+
+
+*/
+
+hr{
+     color: #0f0;
+     height: 5;
+}
+
+#H{
+ color: #0f0;
+ background: red;
+ width: 250;
+height: 30;
+font-family: 'Courier New', Courier, monospace;
+font-weight: bold;
+font-style: normal;
+font-size: medium;
+}
+
+
+
+
+
+/* inline-block &block & inline الفرق بين ال */
+/* 
+BLOCL :
+block >>> بياخد الابعاد بشكل تلقائي من المتصفح 
+block >>> width & hight بيقبل لتعديل عليه ب 
+block >>> margin & padding & border & outline يقبل ال
+block tags example >> p , div ,lists
+
+INLINE :
+inline >>> ابعاده بياخده على قد المحتوى فقط
+inline >>> width & hightلا يقبل التعديل عليه ب 
+inline >>>من اليمين واليسار فقط  margin & padding  يدعم ال
+inline tags example >>> span 
+
+NOTE : >> بنفرق بين البلوك والانلاين ب الباك جراوند اذا ملت الشاشة يعني بلوك اذا لا يعني انلاين
+
+
+INLINE-BLOCK : >> 
+
+وهو جمع لميزة الانلاين الي هي ترتيب العناصر جنب بعض وميزة التعديل عليها بالابعاد 
+lists : اشهر مثال عليها هي 
+<ul>
+<li>home<li/>
+<li>about<li/>
+<li>contact<li/>
+<ul/>
+
+button مثل الازرارinline-block  هناك عناصر هي 
+
+*/
+
+/* display >> none , block , inline , inline-block */
+/* 
+display : none ; >> يعمل على اخفاء العنصر 
+diplay : block ; >> يعني حول العنصر لبلوك 
+display : inline ; >> يعني حول العنصر الى انلاين 
+display : inline-block >> يعني اجمع بين ميزة التعديل على العنصر وترتيبه جنب بعض
+
+*/
+
+/*
+.A{ display: none;} 
+
+
+/*
+li{
+display: inline-block;
+width: 100px;
+height: 50px;
+color: #05d;
+
+
+}
+
+
+/* visibility >> الرؤية  */
+/* 
+visibility: hidden; >> تعمل على اخفاء العنصر مع الحفاظ على مكانه 
+سيتم شرحها لاحقا  drop down تستعمل هذه الميزة في 
+
+ وهي انها لا تسمح العنصر لاكنها تحفيه فقط display:none; هناك فرق بين هذه الميزة و 
+ 
+visibility: visible; >> وهي القيمة الافتراضية
+*/
+
+.B{ visibility: hidden;
+    visibility: visible;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+
+
+/* Position >> [static ( defualt ) , relative , absolute , fixed ] */
+/* 
+
+1- Static >>> is the defualt 
+
+2- Relative >>> وهو يعني تحريك العنصر بالنسبة لمكانه 
+له اربع قيم وبتاخد ارقام بالنسبة المئوية او بالبسكل :
+1- top سوف يتحرك بالنسبة لمكانه من الاعلى
+2- button سوف يتحرك بالنسبة لمكانه من الاسفل
+3- left سوف يتحرك بالنسبة لمكانه من اليسار
+4- right سوف يتحرك بالنسبة لمكانه من اليمين
+ 
+يتم حجز المكان للعنصر نفسه  relative عندما يتم تحريك العنصر ب 
+
+the relative لا تراعي الاشياء اذا تعينت مكانها بحيث بتقف فوق العنصر نفسه ولا تراعي مكانه
+
+دائما توضغ للعنصر الاب او الوالد اما عنصر الابن ياخد ابسليووت 
+
+
+
+3- absolute >> وهو لا يحجز اي مكان بالصفحة ويخرح من الصفحة تماما كانه فوقها 
+يعني لز كان هناك عنصر اخر تحتيه في الكود مباشرة فانه سوف يكون فوقه مباشرة
+
+بالنسبة للصفحة وليس بالنسبة لمكانه  absolute يتم تحريك العنصر في ال
+وله اربع اتجاهات 
+1- top يعني تحرك بالنسبة للصفحة من جهة الاعلى كانه فوق وهيتحرك من فوق لتحت
+2- bottom كانه تحت وهيتحرك من تحت لفوق 
+3- right كانه عاليمين وهيتحرك من اليمين لليسار 
+4- left كانه على اليسار وهيتحرك من اليسار لليمين 
+
+يتم الربط بين الاب والاب في ان ياخد الاب رياليتف والابن ياخد ابسوليوت بدون هذه 
+فسوف يتحرك الابن والاب في اتجاهات غير مرتبطة ببعض
+
+
+4- fixed >>  scrollوهو جعل العنصر تابث في مكان ولا يتحرك حتى لو عملت 
+ في الموقع بيضل تابثheader اكبر مثال عليه هو ال
+
+fixed >> بيحول العنصر من بلوك الى انلاين-بلوك عند وضعه 
+
+
+
+___________________________________________________________________
+position :-استخدامات ال
+1- وضع عناصر بنص الصفحة 
+left: 50%;
+top: 50%;
+### transform: translate(-50%,-50%); ### >>> hero image يسمى ب
+
+2-فهم بيجوا فوق بعض برا الصفحة  absolute  اخدوا  child  لو هناك  عنصران تصنيفهم 
+/* مثال نقل العناصر فوق بعض  */
+/*
+
+L{
+     background: green;
+     position: relative;
+     width: 800px; height: 800px;
+}
+.EX1{
+background:blueviolet ;
+width: 300px;
+height: 150px;
+z-index: 15;
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+}
+
+.EX2{
+background:yellow ;
+width: 500px;
+height: 300px;
+z-index: 10; /*وضيفته التحكم في مين هيطلغ فوق مين الي رقمه اكبر هو الي بيظهر
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+}
+
+*/
+
+/* 3- drop down >> سيتم شرحه قريبا */
+
+
+
+
+
+
+
+/* .parent{ */
+ /* background: red; */
+/* color: #05d; */
+/* width: 300; */
+/* height: 100; */
+/* position: relative; */
+
+/* } */
+/* .child{  */
+/* background: rgb(0, 255, 8); */
+/* color: #05d; */
+/* position: absolute; */
+/* bottom:  20px;   */
+/* left: 100px; */
+/* } */
+
+/* .fixed{  */
+/* background: yellow; */
+/* color: #05d; */
+/* position: fixed; */
+/* width: 300px; */
+/* height: 100; */
+/* } */
+
+/*
+.hero{
+background:pink ;
+width: 100%; 
+height:100%;
+position: relative;
+}
+
+.center{
+background: goldenrod;
+width: 200px;
+height: 50px;
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+}
+*/
+
+
+
+
+/* Float >> [ left , right , none(default)*/
+/* 
+وضيفته انه نجيب العناصر جنب بعض اما عاليمين او عاليسار
+
+: مثل  float هناك مشكلات تضهر عند استخدام ال 
+
+1- float >> يخرج من الاب تبعه يعني لو عملت حجات على الاب الحجات هذه ما بتاثر على الابناء
+
+2- بتيجي جنب الفلووت كانها بتاثر على الي تحتها  float  العناصر الي بتيجي بعد ال
+ 
+الحل >>  
+
+    < div class=" clear"></div>  html   نقوم بعمل في ملف ال
+    بنادي على اسم الكلاسس
+    .clear{ clear : both : } وبتحل المشكلة
+
+*/
+/*
+.F{
+background: gray;
+}
+
+
+.element{
+background: rgb(115, 128, 0);
+width: 20%;
+height: 100px;
+margin: 10px;
+border: 5px solid black;
+float: left;
+
+}
+.clear{
+     clear: both;
+}
+
+
+
+
+
+/* Opacity >> الشفافية  */
+/* 
+بتاخد قيمة من 0 ل 1
+
+من مشاكلها 
+1- الشفافية بتاثر على الكلام وبتخليه خافت 
+
+الحل >> rgbs >> لاحقا سيتم شرحها 
+
+*/
+/*
+.img{
+     width: 200px;
+     height: 200px;
+
+opacity: 0.8 ;
+
+
+}
+
+.clear{clear: both;}
+
+/*
+
+/* Nesting & Grouping  */
+/* First:-  */
+/* Nesting >> وهي عناصر داحل عناصر ابناء داخل الوالدين 
+
+ .parent .child {} for classes      ب  Nesting ينادي على ال
+ للعناصر :
+dev dev p 
+p p 
+dev  p img 
+.item .item p
+
+/* second : */
+/* Grouping : >> وهي خاصية التحميع لعناصر يشتركون بنفس الصفات في سطر واحد 
+نستخدم الفاصلة لتجميع العناصر 
+p , div , .item , span {}
+
+*/
+
+/* Pseudo classes [ :hover , :active ] */
+/* :hover >> اغتي لما احط المؤشر على العنصر تتغير تفاصيله حسب المطلوب */
+/* :active : >>> تعني اضل عاصص على الزر تبع الماوس على المكان المطلوب  */
+/* 
+.O{
+     color: #0f0;
+background:#000;
+width: 100px;
+height: 50px;
+}
+
+.O:hover{
+     background: green;
+     border: 5px black solid;
+ padding: 10px;
+*/
+
+
+/*
+.O{
+     color: rgb(43, 0, 255);
+background:#000;
+width: 100px;
+height: 50px;
+}
+
+.O:hover{
+     color: #0f0;
+     background: green;
+     border: 5px black solid;
+ padding: 10px;
+
+
+}
+
+
+
+
+/*  Pseudo elements [first-line , first-latter , after , before] */
+/* 
+بنادي علبهم ب :: 
+::first-line  >> بيعدل على اول سطر
+::first-latter  >> بيعدل على اول حرف
+::after  >> بيضيف عناصر بعد اخر عنصر من ضمن العنصر الموجود مش براه
+::before  >> بيضيف عناصر قبل اخر عنصر من ضمن العنصر الموجود مش براه
+
+
+*/
+
+/*
+.Pseudo::first-line{
+     color: red;
+     background: #05d;
+}
+
+.Pseudo::first-letter{
+     color: rgb(0, 255, 102);
+     background: rgb(221, 0, 192);
+     font-size: large;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.Pseudo::after{
+     content: "  FINISH ";
+     color: rgb(183, 255, 0);
+     background: rgb(221, 0, 0);
+}
+
+.Pseudo::before{
+     content: " START ";
+     color: rgb(183, 255, 0);
+     background: rgb(221, 0, 0);
+}
+
+
+
+
+/* Selectors [ [ > mean  directily child ] , [ + mean dirict sibling selector ] [ ~ mean all sibling after selector ] ] 
+                            
+/* 
+.selector p {} >> يعني كل البارقراف الي جوا الكلاسس
+
+.selector > p{} >> هيطبق على الابناء المباشرين مش كل الي جواه
+
+.selector + p {} >> تعني هات العنصر المباشر  البارقراف الي بعد هذا السيليكتور مباشرة
+
+.selector ~ p {} >> تعني هات كل العناصر البارقراف الي بعد الكلاسس هذا 
+
+
+Note >> in ( + ) >> لازم العناصر تكون مباشرتا ملزقة فيه واذا ما كانت وراه مباشرة مش راح يشتغل 
+
+Note >> in ( ~ ) >> بياخد كل العناصر حتى لو مش لازقة فيه مباشرة 
+
+*/
+
+/*
+.selector p { color: #05d;}
+
+.selector > p{ color: yellowgreen;}
+
+.selector + p {color:aqua;} 
+
+.selector ~ p {color:rgb(255, 0, 179);} 
+
+
+
+
+
+
+body{
+margin: 20px;
+padding: 20px;
+}
+
+
+
+/* Attribute selectors & Universal selector */
+/* 
+First >> Attribute selectors [ ]
+وهي لتحديد اضافي للي بدك تعدل عليه عشان تصغر مساحة التعديل يتم باضافة الخاصية بين الاقواس
+.input[type="text"] { } >> سوف يعدل على الي خاصيته نص فقط 
+
+*/
+/*
+input{background: #ccc;} /*  للكل  */
+
+/* input[type="text"]{background: #0cd;} خصصنا لون للنص */
+
+
+
+/* [type="text"]{background: #0fc;}    هيشتغل على اي اشي ماخد هذا الاتربييوت */
+
+
+
+/* 
+Second: 
+Universal selector  >> وهي جمع كل العناصر مع بغض 
+
+*{
+margin: 0;
+padding: 0;
+}
+
+
+
+*/
+
+/*
+*{
+margin: 0;
+padding: 0;
+}
+
+
+
+/* navbar وهي تتكون من راس الصفحة والقائمة الي فوق الي من لينكات
+
+
+
+
+
+
+
+
+*/
+/*
+.navbar{
+background: #555;
+height: 20%;
+
+}
+
+
+.navbar > .header{
+     color: white;
+font-size: 50px;
+margin-left: 15px;
+margin-top: 10px;
+padding: 30px;
+float: left;
+width: 30%;
+
+
+}
+/*
+ /*     > احنا حطينا ال */
+/* عشان التعديل فقط يكون على الابناء المباشرين فقط  */
+/*
+.navbar > ul li{
+color: black;
+font-size: 32px;
+font-family: Arial, Helvetica, sans-serif;
+padding:20px;
+margin-top: 45px;
+float: left;
+
+
+}
+
+
+li a {
+     color: black;
+}
+
+div > ul li {
+position: relative;
+
+
+}
+
+
+
+
+div > ul li ul {
+     position: absolute;
+     display: none; 
+}
+ 
+div > ul li a:hover + ul { /*  الي بعده تظهرul  ال  aتعني لما اشاور على ال */
+     /* display: block; */
+
+   
+/* } */
+
+/*
+div > ul li ul li a {
+
+     color: green;
+     border: black solid 5px;
+     background: #ccc;
+    
+
+}
+
+
+ 
+
+.clear{clear: both;}
+
+
+
+
+
+div > ul li {
+position: relative;
+
+
+}
+
+
+
+
+div > ul li ul {
+     position: absolute;
+     display: none; 
+}
+ 
+div > ul li a:hover + ul {
+     display: block;
+}
+
+
+input , select , label{
+     display: block;
+     width: 100%;
+
+
+}
+
+
+
+form input:focus { /* يعني لما اشاور على المدخل يتغير غليه اشي */
+/*
+     background: rgb(180, 184, 198);
+     border:gray solid 2px ;
+}
+
+url{
+     width: 10px; height: 10px;
+}
+
+
+/* لاضافة صورة بجانب كلمة الفورم*/
+/*
+#A{
+     width: 100%;
+     
+     box-sizing: border-box;
+     margin-left: 10px ;
+     border-radius: 4px; /* مسؤولة عن الحواف تيع الفورم*/
+     /*
+     background-color: white;
+     background-image: url(../images/learn2.png);
+     background-repeat:no-repeat ;
+     background-position:10px 20px  ;
+     padding: 12px 20px 12px 40px; /* placeholder حركت ال*/
+
+/* } */
+ 
+
+/* after & before 
+تستخدم لاضافة محتوى او شكل قبل او بعد المحتوى الاصلي تبعك 
+الاشي الي انت بتضيفه بيكون من ضمن العنصر المضاف اليه
+
+*/
+/* مثال اضافة مربع احمر بحانب القائمة بدلا من النقطة السودة*/
+/* 
+
+
+
+
+
+*/
+
+
+ul {
+     list-style: none;
+}
+
+ul li{vertical-align: middle;}
+
+ul li::before{
+     content: "" ;
+     display: inline-block; /*because after ,before inline so we will convert it to block without cinverting no any thung will happen*/
+background-color: blueviolet;
+width: 5px;
+height: 5px;
+margin-right: 10px; /* عشان نبعد الكلام عن المربع الي انا عملته*/
+vertical-align: middle; /*... لو بدي اوسطن عنصر ماخد انلاين -بلوك بالطول نستخدم */
+
+
+}
+
+
+
+
+/* Gallery >> صور جنب بعض */
+/* مثال بسيط عن المعرض ولاحقا سيتم التطبيث عليه بصورة اعمق */
+/* بنعمل المعرض انه بنحط الصورة في الانكور تاق  */
+/*
+<a href="images/learn1.png" target="_blank">
+     <img src="images/learn1.png" alt="learn1"  width="400px" height="400px">
+    </a>
+
+*/
+
+bottom: 0;
+           top: 0;
+           left: 0;
+           right: 0;
+/* Spesificity >> الاولويات */
+
+/* معادلة الاولويات  */
+
+/* styleinline id (class , psudo classses , attrpute selector ) elements  */
+
+
+/*
+ex 1
+
+div .item p .K 
+(0 for styleinline ) (o for id ) ( 2 for classes ) ( 2 for elements ) >> spesificity is 22 
+
+ex 2 
+
+#KILL .CELL [type="text"] .he div >>
+(0 for styleinline ) (1 for id ) ( 3 for two classes and one attr selector ) ( 1 for elements ) >>  spesificity is 131 
+
+
+
+
+
+*/
+
+
+/* اشياء مهمة  */
+        /* 
+         1- margin:auto; لو بدي اوسطن عنصر بلوك استخدم 
+         2- text-align:center ; لو بدي اوسطن نص استخدم 
+         3- text-align:center; اقدر اوسطن اي عنصر انلاين-بلوك باستخدام باعطاه للعنصر الاب يكون بلوك مش للابن نفسه
+         4- margin:auto; بيشتغل بس على البلوك اما الانلاين بلوك ما بيشتغل
+         5- margin-left:auto; لو بدي احرك العنصر كله لليمين
+         6- margin-right:auto; لو بدي احرك العنصر كله لليسار
+
+*/
+/*
+div{
+width: 200px; height: 200px;
+background:red;
+margin: auto; /* عشان اوسطن العنصر نفسه بتص الصفحة*/
+/* text-align: center; عشان اوسطن النص الي في العنصر بالنص */
+
+/* } */
+
+
+
+/* float & inline-block الفرق بين  */
+
+/* 
+1- inline-block >> بيعطي مسافات بين كل عنصر وعنصر 
+
+2- float >> ما بيعطي مسافات وبيلزقهم مع بعض 
+
+ 
+*/
+
+
+
+/* 
+
+box-sizing: ; >> تعني لما اعطي للعنصر بوردر او باددنق ما ياصر على الابعاد 
+او بمعنى اخر ياخد من الابعاد الاصلية وما يزود 
+
+
+<!-- draggable="false" تغتي ممنوع سحب وافلات الصورة -->
+
+
+ cursor: pointer; /*تعني الاشارة بالماوس تكون على كل الزر مش على الكلام فقط*/
+
+
+
+/*
+
+.hover-opacity{
+    transition: opacity 0.5;  غشان التاثير يصير ببطىء وخصصنا للشفافية عشان ما تصير بطيء لكل العنصر 
+}
+
+ملاحظة : 
+position:fixed ; & position:absolute ; بيحولو العنصر من بلوك الى انلاين-بلوك
+
+'
+
+
+/* dropdown افضل تكنيك لل
+/*
+
+   opacity: 0;
+   visibility: hidden;
+   transform: opacity 0.5s , visibility 0.5s;
+
+}
+
+.dropdown:hover .dropdown-menu{ 
+    opacity: 1;
+   visibility: visible;
+
+*/
+*/
+
+
+/*
+    line-height: 35px; /*  بتفس قيمة الارتفاع عشان اوسطن الايقونة بالمتصف بالزبط  line-heigthبنستخدم 
+
+
+border-radius: 50%; >> بنعمل الشكل دائرة
+
+ملاحظة :لما يكون الابن ماخد ابسليوت ومالي الاب كله باددينك الاب مش هياثر لان الابن ماخد الاب كله 
+
+
+
+width: 100%;
+height: 100%;
+تساوي : \ 
+           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

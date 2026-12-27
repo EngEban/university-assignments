@@ -1,0 +1,90 @@
+
+/* portofilio section */
+
+.portofilio{
+    background: #f9f9f9;
+}
+
+
+.poropfilio-img{
+    width: 30%;
+    float: left;
+    margin-bottom: 1px;
+    position: relative;
+    padding: 20px ; /* للاطار الي حولين الصورة   */
+}
+
+
+
+
+.poropfilio-img img{
+    width: 100%;
+}
+
+
+.poropfilio-img.mg{
+    margin: 0 2%;
+    
+}
+
+.poropfilio-img .layer-content{
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s;
+
+
+}
+.poropfilio-img:hover .layer-content{
+    opacity: 1;
+    visibility:visible ;
+}
+
+
+.layer-content .layer-info{
+    position: absolute;
+    top: 50%;
+    left: 50%; 
+    width: 80%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    width: 65%;
+    
+
+
+}
+
+
+.layer-content .category{
+    color: #6195ff;
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.layer-content-title{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+   
+}
+
+
+.layer-content a i{
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    color: white;
+    font-weight: bolder;
+    line-height: 35px; /*  بتفس قيمة الارتفاع عشان اوسطن الايقونة بالمتصف بالزبط  line-heigthبنستخدم */
+    background: #6195ff;
+
+}

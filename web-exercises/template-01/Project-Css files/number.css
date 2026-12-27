@@ -1,0 +1,38 @@
+
+/* number section */
+
+.number{
+    position: relative;
+    background-image: url(../images/background/background3.jpg);
+    height: 300px; /* ارتفاعه صفر بسبب انه ابنه الاوفرليه ابسليوت عشان هيك حطينا اله ارتفاع*/
+    background-size: cover;
+    background-attachment: fixed; /*عشان تضل تابته معاي لما اعمل سكرول*/
+}
+
+
+
+.number-item{
+    width: 25%;
+    float: left;
+    text-align: center;
+    padding:  100px 0;
+
+}
+
+.number-item .icon {
+    color: #6195ff;
+    margin-bottom: 15px;
+}
+
+.number-item-title{
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+ 
+}
+
+.number-item-text{
+    color: white;
+    font-size: 20px;
+
+}

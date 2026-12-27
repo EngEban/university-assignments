@@ -1,0 +1,221 @@
+
+
+/*Generals */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mg{
+    margin: 5px 0;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    display: inline-block;
+}
+.general-span{
+    display: block;
+    width: 60px;
+    height: 3px;
+    margin: 20px auto;
+    background: radial-gradient(circle at center, #7cacf9 0%, #4aa2cf 100%) ; 
+}
+
+body {
+    background-color: #22469a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* TODO 1: Fixed Navbar with Flexbox */
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /*يعني اعمل مسافي بين كل عنصر وعنصر */
+    align-items: center; 
+    position: fixed; /*ثابتة عشان ما يتحرك بالنزول والطلوع */
+    top: 0;
+    width: 100%;
+    padding: 1.3rem 10%;
+    background-color: rgba(106, 143, 228, 0.95);
+    z-index: 1000; /*عشان يكون ظاهر في الصفحة كلها*/
+    border-bottom: 1px solid #1e293b;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-top: 10px ;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s; /*التغيير على عنصر اللون ب 3 ثواني */
+}
+
+.nav-links a:hover {
+    color: #383ef8;
+}
+
+/* TODO 2: Hero Section */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh; /*يعني املا الصفحة كلها */
+    text-align: center;
+    padding: 0 20px;
+    background: radial-gradient(circle at center, #1963d9 0%, #3e5b9e 100%); /*تدري دائري للالوان */
+}
+
+.hero h1 {
+    font-size: 60px; 
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: #94a3b8;
+    max-width: 700px;
+    margin-bottom: 2rem;
+}
+
+/* TODO 3: Features Section (3-Column Grid) */
+.features {
+    padding: 100px 5%;
+    text-align: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.feature-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    transition: transform 1s; /*تحريك الشاشة للاعلى هياخد 1 ثانية*/
+    border: 1px solid #334155;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: #38bdf8;
+}
+
+/* TODO 4: Testimonials (Flexbox Row) */
+.testimonials {
+    padding: 100px 5%;
+    background-color: #22368e;
+}
+
+.testimonials .center{
+    text-align: center;
+}
+
+.testimonials-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /*يعني لما الصفحة تصغر العناصر تنول تحت بعضها */
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.testimonial-card {
+    background: #2a487a;
+    padding: 25px;
+    border-radius: 12px; /*بيعمل حواف للبوردر*/
+    max-width: 350px;
+    flex: 1 1 300px; /* flex: flex-grow , flex-shrink , flex-basis */
+}
+
+.testimonial-card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /*يعمل الشكل دائري*/
+    margin: 10px 0;
+}
+
+
+
+
+/* TODO 5: Footer (3-Column Grid) */
+footer {
+    display: grid; /*شغلنا الgrid */
+    grid-template-columns: repeat(3, 1fr); /*3 columns same */
+    gap: 150px; /*المسافة بين كل عمود والتاني */
+    padding: 60px 15%;
+    background-color: #1c58e3;
+    border-top: 1px solid #1e293b;
+}
+
+footer h4 {
+    margin-bottom: 20px;
+    color: #042736;
+}
+
+footer ul {
+    list-style: none;
+    
+}
+
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #FfF;
+    text-decoration: none;
+}
+
+
+
+footer .general-span{
+    display: block;
+    width: 40px;
+    height: 3px;
+    margin: 20px 0;
+    background: radial-gradient(circle at center, #7cacf9 0%, #4aa2cf 100%) ; 
+}
+
+
+
+
+.copy{
+    grid-column: span 3; 
+    text-align: center; 
+    margin-top: 40px; 
+    color: #46d0e6;
+}
+
+
+
+
+.btn-primary { background: #38bdf8; color: #0f172a; }
+
+.btn-primary:hover{
+    background:  #0f172a; color:  #38bdf8; 
+
+}
+.btn-secondary { border: 1px solid #38bdf8; color: #38bdf8; }
+
+
+.btn-secondary:hover{
+    color: #0f172a; border: 1px solid #0f172a;
+}
+

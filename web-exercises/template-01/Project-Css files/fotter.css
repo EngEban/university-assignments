@@ -1,0 +1,67 @@
+
+
+/* footer */
+
+
+.fotter{
+    padding: 60px 0;
+    background: #222;
+    text-align: center;
+    position: relative;
+}
+
+.fotter img{
+    margin-bottom: 20px;
+}
+
+.fotter-link{
+    list-style: none;
+}
+.fotter-link li{
+    display: inline-block;
+    
+
+}
+
+
+
+.fotter-link li a{
+    display: block;
+    background-color: #6195ff;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    border-radius: 50%;
+    margin:0 5px 30px 5px;
+}
+
+
+
+.fotter-link li a i{
+line-height: 40px;
+}
+
+.desc{
+    display: block;
+    position: absolute;
+    /* top: 50%; */
+    left: 50%;
+     transform: translate(-50%,-50%);
+     margin:10px 0 ;
+ 
+}
+
+.fotter .fotter-desc{
+    letter-spacing: 2px;
+    color: #fff;
+    font-size: 17px;
+    float: left;
+  
+}
+
+
+.fotter .fotter-copy{
+    font-size: 18px;
+    color: #6195ff;
+     float: left;
+}

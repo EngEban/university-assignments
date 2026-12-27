@@ -1,0 +1,118 @@
+
+<!DocType html>
+<html >
+<head>
+    <title>Assigment 2 : Eban Tbail 1320221861</title>
+    <meta charset="utf-8">
+    <style>
+        input {
+            margin: 5px 10px;
+        }
+        fieldset {
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        legend {
+            padding: 0 10px;
+            font-weight: bold;
+            color: #222;
+        }
+        button {
+            margin: 10px;
+            background-color: #222;
+            border-radius: 5px;
+            padding: 10px 20px;
+            border: none;
+            transition: background 0.5s;
+            cursor: pointer;
+        }
+        button a {
+            color: #fff;
+            text-decoration: none;
+        }
+        button:hover {
+            background-color: rgb(94, 251, 94);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        <div class="form-content">
+            <form action="/upload" method="POST" enctype="multipart/form-data">
+                <input type="search" placeholder="Search context..."> <br><br>
+
+                <fieldset>
+                    <legend>personal Info</legend>
+                    <label for="fullname"><b>Full Name</b></label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter Your Fullname" required autofocus>
+
+                    <label><b>Gender</b></label>
+                    <input type="radio" name="K" id="male"/> <label for="male">Male</label>
+                    <input type="radio" name="K" id="female"/> <label for="female">Female</label>
+                    <br><br>
+                    
+                    <label for="date"><b>Date of Birth</b></label>
+                    <input id="date" type="date" required/>
+
+                    <label><b>Country</b></label>
+                    <select required>
+                        <option value="" hidden>Choose Country</option>
+                        <option>Palestine</option>  
+                        <option>Egypt</option>
+                        <option>Syria</option>
+                        <option>Jordan</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>UserInfo</legend>
+                    <label for="username"><b>UserName</b></label>
+                    <input type="text" id="username" name="username" readonly value="ebantbail">
+
+                    <label for="email"><b>Email</b></label>
+                    <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+
+                    <label for="password"><b>Password</b></label>
+                    <input type="password" id="password" name="password" placeholder="Enter Your password" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Skills</legend>
+                    <label><b>Skills:</b></label><br>
+                    <input type="checkbox" id="py"/> <label for="py">Python</label>
+                    <input type="checkbox" id="js"/> <label for="js">JavaScript</label>
+                    <input type="checkbox" id="html"/> <label for="html">HTML</label>
+                    <br><br>
+                    
+                    <label for="url"><b>Your Web</b></label>
+                    <input type="url" name="url" id="url" placeholder="https://example.com">
+                    
+                    <br><br>
+                    <label>Level of Experience:</label>
+                    <input type="range" step="20">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Contact</legend>
+                    <label for="tel"><b>Phone</b></label>
+                    <input type="tel" id="tel" name="tel" placeholder="Enter Your Phone" required>
+                    
+                    <br><br>
+                    <label for="file"><b>Files</b></label>
+                    <input type="file" name="file" id="file" required>
+                    
+                    <br><br>
+                    <label for="msg"><b>Message</b></label><br>
+                    <textarea cols="50" rows="5" name="msg" id="msg" placeholder="Write your message here..."></textarea>
+                </fieldset>
+
+                <button type="submit"><a href="#"><b>Send Message</b></a></button>
+                <button type="reset"><a href="#"><b>Clear</b></a></button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
